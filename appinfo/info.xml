@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<!--
+  - SPDX-FileCopyrightText: 2026 Friedl & Friedl GbR (Nexthosting)
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>komplettsicherung</id>
+	<name>Complete Backup</name>
+	<summary>Encrypted backups of your whole Nextcloud to your own storage, with restore</summary>
+	<description><![CDATA[Backs up your whole Nextcloud: files, database, settings and the list of apps. Everything is encrypted on your server before it is sent to the storage you choose: S3, SFTP, WebDAV, SMB, FTP or a local folder. Restore single files, one user or the whole Nextcloud, also on a new server. All functions are free.
+
+Support: support@nexthosting.net]]></description>
+	<version>0.1.0</version>
+	<licence>agpl</licence>
+	<author mail="support@nexthosting.net" homepage="https://nexthosting.net">Nexthosting (Friedl &amp; Friedl GbR)</author>
+	<namespace>Komplettsicherung</namespace>
+	<category>tools</category>
+	<category>security</category>
+	<website>https://nexthosting.net</website>
+	<bugs>https://github.com/nexthostingdotnet/komplettsicherung/issues</bugs>
+	<repository type="git">https://github.com/nexthostingdotnet/komplettsicherung</repository>
+	<dependencies>
+		<php min-version="8.2"/>
+		<nextcloud min-version="34" max-version="35"/>
+	</dependencies>
+	<background-jobs>
+		<job>OCA\Komplettsicherung\BackgroundJob\SicherungJob</job>
+		<job>OCA\Komplettsicherung\BackgroundJob\WachJob</job>
+		<job>OCA\Komplettsicherung\Nexthosting\StandJob</job>
+	</background-jobs>
+	<commands>
+		<command>OCA\Komplettsicherung\Command\Sichern</command>
+		<command>OCA\Komplettsicherung\Command\Liste</command>
+		<command>OCA\Komplettsicherung\Command\Pruefen</command>
+		<command>OCA\Komplettsicherung\Command\Holen</command>
+		<command>OCA\Komplettsicherung\Command\Wiederherstellen</command>
+		<command>OCA\Komplettsicherung\Command\Uebernehmen</command>
+		<command>OCA\Komplettsicherung\Command\Entfernen</command>
+		<command>OCA\Komplettsicherung\Nexthosting\VerbindenBefehl</command>
+	</commands>
+	<settings>
+		<admin>OCA\Komplettsicherung\Settings\AdminSettings</admin>
+		<admin-section>OCA\Komplettsicherung\Settings\AdminSection</admin-section>
+	</settings>
+	<navigations>
+		<navigation role="admin">
+			<name>Complete Backup</name>
+			<route>komplettsicherung.seite.index</route>
+			<icon>app.svg</icon>
+			<order>90</order>
+		</navigation>
+	</navigations>
+</info>

@@ -1,0 +1,1084 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Friedl & Friedl GbR (Nexthosting)
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ *
+ * Eine Datei für die ganze Seite, alle Klassen mit „ks-“. Farben, Abstände und Rundungen nur aus Nextclouds Variablen.
+ */
+
+.ks {
+	--ks-lesebreite: 68ch;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 920px;
+	padding: 24px clamp(16px, 4vw, 40px) 64px;
+	overflow-wrap: break-word;
+}
+
+.ks *,
+.ks *::before {
+	box-sizing: border-box;
+}
+
+.ks h2 {
+	margin: 0 0 12px;
+	font-size: 26px;
+	font-weight: bold;
+	line-height: 1.25;
+	text-wrap: balance;
+}
+
+.ks h3 {
+	margin: 32px 0 8px;
+	font-size: 20px;
+	font-weight: bold;
+	line-height: 1.3;
+	text-wrap: balance;
+}
+
+.ks h4 {
+	margin: 24px 0 4px;
+	font-size: 16px;
+	font-weight: bold;
+	line-height: 1.4;
+}
+
+.ks h3[tabindex="-1"]:focus {
+	outline: none;
+}
+
+.ks p {
+	max-width: var(--ks-lesebreite);
+	line-height: 1.5;
+}
+
+.ks a:not([class]) {
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.ks a:focus-visible,
+.ks summary:focus-visible,
+.ks code:focus-visible,
+.ks-arten button:focus-visible {
+	outline: 2px solid var(--color-main-text) !important;
+	outline-offset: 2px;
+	border-radius: var(--border-radius-small);
+}
+
+.ks-leise {
+	color: var(--color-text-maxcontrast);
+}
+
+.ks-server {
+	color: var(--color-text-maxcontrast);
+	font-family: monospace;
+	font-size: 13px;
+	overflow-wrap: anywhere;
+}
+
+.ks .notecard .ks-server {
+	color: inherit;
+}
+
+/* Was los ist, was zu tun ist, was die App tut: Absätze, die man einzeln findet */
+.ks .notecard p + p {
+	margin-top: 6px;
+}
+
+.ks-absatz + .ks-absatz {
+	margin-top: 12px;
+}
+
+.ks-laden {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	align-items: flex-start;
+	min-height: 200px;
+}
+
+.ks-warten {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	min-height: 44px;
+}
+
+.ks-knoepfe {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin-top: 16px;
+}
+
+/* Lange Beschriftungen brechen um, statt mit … abgeschnitten zu werden */
+.ks .ks-knoepfe .button-vue {
+	height: auto;
+}
+
+.ks .ks-knoepfe .button-vue__text {
+	padding-block: 4px;
+	overflow: visible;
+	text-align: start;
+	white-space: normal;
+}
+
+.ks-kasten {
+	margin: 16px 0;
+	padding: 16px 20px 20px;
+	border: 1px solid var(--color-border-dark);
+	border-radius: var(--border-radius-container);
+}
+
+.ks-kasten > p + p {
+	margin-top: 8px;
+}
+
+.ks-kasten > h4:first-child {
+	margin-top: 0;
+}
+
+.ks-punkte {
+	margin: 4px 0;
+	padding-inline-start: 20px;
+	list-style: disc;
+}
+
+.ks-punkte--saetze > li {
+	max-width: var(--ks-lesebreite);
+	padding: 3px 0;
+	line-height: 1.5;
+}
+
+.ks-schlicht {
+	list-style: none;
+}
+
+/* ---------- Reiter ---------- */
+
+.ks-reiter {
+	margin-bottom: 24px;
+	border-bottom: 1px solid var(--color-border);
+}
+
+.ks-reiter ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 4px;
+}
+
+.ks .ks-reiter a {
+	display: flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 14px;
+	border-bottom: 3px solid transparent;
+	color: var(--color-text-maxcontrast);
+	text-decoration: none;
+}
+
+.ks .ks-reiter a:hover {
+	border-bottom-color: var(--color-border-maxcontrast);
+	color: var(--color-main-text);
+}
+
+.ks .ks-reiter a[aria-current] {
+	border-bottom-color: var(--color-primary-element);
+	color: var(--color-main-text);
+	font-weight: bold;
+}
+
+/* ---------- Übersicht ---------- */
+
+.ks-antwort {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 16px;
+	align-items: center;
+	margin-bottom: 16px;
+}
+
+.ks-antwort__text {
+	flex: 1 1 260px;
+	min-width: 0;
+}
+
+.ks-antwort h3 {
+	margin: 0;
+	font-size: 24px;
+}
+
+.ks-antwort--gut .ks-antwort__bild,
+.ks-farbe--gut {
+	color: var(--color-element-success);
+}
+
+.ks-antwort--nie.ks-antwort--laeuft .ks-antwort__bild {
+	color: var(--color-text-maxcontrast);
+}
+
+.ks-antwort--gefahr .ks-antwort__bild,
+.ks-antwort--fremd .ks-antwort__bild,
+.ks-antwort--luecken .ks-antwort__bild,
+.ks-antwort--aus .ks-antwort__bild,
+.ks-farbe--warnung {
+	color: var(--color-element-warning);
+}
+
+.ks-antwort--nie .ks-antwort__bild,
+.ks-antwort--alt .ks-antwort__bild,
+.ks-farbe--fehler {
+	color: var(--color-element-error);
+}
+
+.ks-tage ol {
+	display: grid;
+	grid-template-columns: repeat(14, minmax(0, 1fr));
+	gap: 4px;
+	max-width: 620px;
+	margin: 12px 0 8px;
+}
+
+.ks-tage li {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	align-items: center;
+}
+
+.ks-tage__feld {
+	display: grid;
+	place-items: center;
+	width: 100%;
+	height: 32px;
+	border: 1px solid var(--color-border-dark);
+	border-radius: var(--border-radius-small);
+}
+
+.ks-tage__tag {
+	color: var(--color-text-maxcontrast);
+	font-size: 13px;
+	font-variant-numeric: tabular-nums;
+}
+
+.ks-tage__gut .ks-tage__feld {
+	border-color: var(--color-element-success);
+	background: var(--color-element-success);
+	color: var(--color-main-background);
+}
+
+.ks-tage__luecken .ks-tage__feld {
+	border-color: var(--color-element-warning);
+	color: var(--color-element-warning);
+}
+
+.ks-tage__fehler .ks-tage__feld {
+	border-color: var(--color-element-error);
+	color: var(--color-element-error);
+}
+
+.ks-zeilen {
+	display: block;
+	margin: 8px 0 16px;
+	border-top: 1px solid var(--color-border);
+}
+
+.ks-zeilen > div {
+	display: grid;
+	grid-template-columns: minmax(140px, 1fr) minmax(0, 3fr);
+	gap: 4px 24px;
+	padding: 12px 0;
+	border-bottom: 1px solid var(--color-border);
+}
+
+.ks-zeilen dt {
+	width: auto;
+	padding: 0;
+	color: var(--color-text-maxcontrast);
+	text-align: start;
+}
+
+.ks-zeilen dd {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	line-height: 1.5;
+}
+
+.ks-zeilen dd > a {
+	align-self: flex-start;
+}
+
+.ks-lang {
+	color: var(--color-text-maxcontrast);
+	overflow-wrap: anywhere;
+}
+
+/* ---------- laufende Arbeit ---------- */
+
+.ks-lauf__kopf {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	align-items: flex-start;
+	justify-content: space-between;
+}
+
+.ks-lauf__kopf > div {
+	flex: 1 1 240px;
+	min-width: 0;
+}
+
+.ks-lauf__phase {
+	font-size: 17px;
+	font-weight: bold;
+}
+
+/* Wie viel noch kommt, weiß vorher niemand: Der Balken zeigt nur, dass gearbeitet wird. */
+.ks-lauf__balken {
+	position: relative;
+	height: 4px;
+	margin: 16px 0 4px;
+	overflow: hidden;
+	border-radius: 2px;
+	background: var(--color-background-darker);
+}
+
+.ks-lauf__balken::before {
+	position: absolute;
+	inset: 0;
+	width: 30%;
+	border-radius: 2px;
+	background: var(--color-primary-element);
+	content: '';
+	animation: ks-lauf 1.8s ease-in-out infinite alternate;
+}
+
+.ks-lauf__balken--ruht::before {
+	display: none;
+}
+
+@keyframes ks-lauf {
+	from { transform: translateX(0); }
+	to { transform: translateX(234%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ks-lauf__balken::before {
+		width: 100%;
+		animation: none;
+		opacity: 0.5;
+	}
+}
+
+.ks-zahlen {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 32px;
+	margin-top: 12px;
+}
+
+.ks-zahlen > div {
+	display: flex;
+	gap: 8px;
+}
+
+.ks-zahlen dt {
+	width: auto;
+	padding: 0;
+	color: var(--color-text-maxcontrast);
+}
+
+.ks-zahlen dd {
+	margin: 0;
+	padding: 0;
+	font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Einrichtung ---------- */
+
+.ks-stepper {
+	margin: 20px 0 8px;
+}
+
+/* Schmal: nur der jetzige Schritt trägt seinen Namen, die anderen liest nur noch der Screenreader */
+@media (width <= 480px) {
+	/* Gleich breite Schritte: sonst schiebt ein langer Name die Verbindungslinien auseinander. Er darf in den Seitenrand ragen. */
+	.ks .ks-stepper {
+		overflow-x: visible;
+	}
+
+	.ks .ks-stepper > li {
+		min-width: 0;
+	}
+
+	.ks-stepper > li:not([aria-current]) > div > span:last-child {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+}
+
+.ks-angebot {
+	margin-top: 14px;
+	padding: 24px clamp(16px, 4vw, 32px) 24px;
+	border: 2px solid var(--color-primary-element);
+	border-radius: var(--border-radius-container-large);
+}
+
+.ks-angebot h4 {
+	margin: 0;
+	font-size: 22px;
+}
+
+.ks-angebot__titel {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+}
+
+.ks-angebot__titel img {
+	flex: none;
+}
+
+.ks .ks-angebot__satz {
+	margin-top: 6px;
+	font-size: 16px;
+}
+
+.ks-angebot__liste {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+	gap: 10px 32px;
+	margin: 20px 0 24px;
+}
+
+.ks-angebot__liste li {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+	line-height: 1.5;
+}
+
+.ks .ks-angebot__liste .icon-vue {
+	flex: none;
+	min-width: 0;
+	min-height: 0;
+	margin-top: 2px;
+	color: var(--color-element-success);
+}
+
+.ks-knopfblock {
+	margin-top: 16px;
+}
+
+.ks .ks-gesendet {
+	margin-top: 12px;
+}
+
+.ks-wahl > section + section {
+	margin-top: 36px;
+}
+
+.ks-wahl > section + section h4 {
+	font-size: 18px;
+}
+
+.ks-wahl section > p + p {
+	margin-top: 8px;
+}
+
+.ks-arten {
+	margin-top: 12px;
+	overflow: hidden;
+	border: 1px solid var(--color-border-dark);
+	border-radius: var(--border-radius-container);
+}
+
+.ks-arten li + li {
+	border-top: 1px solid var(--color-border);
+}
+
+.ks-arten button {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 20px;
+	gap: 0 12px;
+	align-items: center;
+	width: 100%;
+	min-height: 60px;
+	margin: 0;
+	padding: 10px 16px;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	color: var(--color-main-text);
+	font-weight: normal;
+	text-align: start;
+	white-space: normal;
+	cursor: pointer;
+}
+
+.ks-arten button:hover:not(:disabled) {
+	background: var(--color-background-hover);
+}
+
+.ks-arten button:focus-visible {
+	outline-offset: -3px;
+}
+
+.ks-arten button:disabled {
+	opacity: 1;
+	cursor: default;
+}
+
+.ks-arten button:disabled .ks-arten__name {
+	color: var(--color-text-maxcontrast);
+}
+
+.ks-arten button span {
+	cursor: inherit;
+}
+
+.ks-arten__name {
+	font-weight: bold;
+}
+
+.ks-arten__text {
+	grid-column: 1;
+	color: var(--color-text-maxcontrast);
+	line-height: 1.4;
+}
+
+.ks .ks-arten__pfeil {
+	grid-row: 1 / 3;
+	grid-column: 2;
+	align-self: center;
+	min-width: 0;
+	height: 20px;
+	min-height: 0;
+}
+
+.ks-formular {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	max-width: 560px;
+	margin-top: 12px;
+}
+
+.ks-formular > h4,
+.ks-formular > p {
+	margin: 0;
+}
+
+.ks-formular .ks-knoepfe {
+	margin-top: 4px;
+}
+
+.ks-feld__wahl {
+	width: 100%;
+	margin: 0;
+}
+
+.ks-host {
+	padding: 12px 16px 16px;
+	border: 1px solid var(--color-border-dark);
+	border-radius: var(--border-radius-element);
+}
+
+.ks-host__titel {
+	font-weight: bold;
+}
+
+.ks-host__abdruck {
+	font-family: monospace;
+	overflow-wrap: anywhere;
+}
+
+.ks-host__fehler {
+	color: var(--color-text-error);
+}
+
+.ks-schritte {
+	margin: 8px 0 0;
+}
+
+.ks-schritte > li {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	padding: 4px 0;
+	line-height: 1.5;
+}
+
+.ks .ks-schritte .icon-vue {
+	flex: none;
+	min-width: 0;
+	min-height: 0;
+	margin-top: 1px;
+}
+
+.ks .ks-schritte__gut .icon-vue {
+	color: var(--color-element-success);
+}
+
+.ks .ks-schritte__fehler .icon-vue {
+	color: var(--color-element-error);
+}
+
+.ks-schritte__ausgelassen {
+	color: var(--color-text-maxcontrast);
+}
+
+.ks-konto {
+	margin: 8px 0;
+	font-size: 20px;
+	font-weight: bold;
+	overflow-wrap: anywhere;
+}
+
+/* ---------- Notfallschlüssel ---------- */
+
+.ks-gruppen {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 8px;
+	max-width: 560px;
+	margin: 20px 0;
+}
+
+.ks-gruppen li {
+	display: flex;
+	gap: 10px;
+	align-items: baseline;
+	padding: 10px 12px;
+	border: 1px solid var(--color-border-dark);
+	border-radius: var(--border-radius-element);
+	font-family: monospace;
+	font-size: 18px;
+	letter-spacing: 0.06em;
+}
+
+.ks-gruppen__nr {
+	color: var(--color-text-maxcontrast);
+	font-family: var(--font-face);
+	font-size: 13px;
+	letter-spacing: 0;
+	user-select: none;
+}
+
+.ks-gruppenfelder {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+	gap: 12px;
+}
+
+.ks-gruppenfelder input,
+.ks-schluesselfeld input {
+	font-family: monospace;
+	letter-spacing: 0.06em;
+}
+
+.ks-hinweis {
+	margin-top: 16px;
+}
+
+.ks-knoepfe--weiter {
+	margin-top: 24px;
+	padding-top: 20px;
+	border-top: 1px solid var(--color-border);
+}
+
+.ks-druck {
+	display: none;
+}
+
+@media print {
+	/* Nextclouds Hintergrundbild und Mindesthöhe ergäben Tinte und eine zweite, leere Seite */
+	html:has(body.ks-druckt),
+	body.ks-druckt {
+		position: static !important;
+		height: auto !important;
+		min-height: 0 !important;
+		background: #fff !important;
+	}
+
+	body.ks-druckt::before,
+	body.ks-druckt::after {
+		display: none !important;
+	}
+
+	body.ks-druckt > *:not(.ks-druck) {
+		display: none !important;
+	}
+
+	body.ks-druckt .ks-druck {
+		display: block;
+		padding: 20mm;
+		background: #fff;
+		color: #000;
+	}
+
+	.ks-druck h1 {
+		margin-bottom: 10mm;
+		font-size: 18pt;
+	}
+
+	.ks-druck__schluessel {
+		margin: 10mm 0;
+		padding: 6mm;
+		border: 1pt solid #000;
+		font-family: monospace;
+		font-size: 15pt;
+		word-break: keep-all;
+	}
+}
+
+/* ---------- Zeitplan ---------- */
+
+.ks-zeit {
+	max-width: 220px;
+}
+
+.ks fieldset {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.ks legend,
+.ks-holen legend {
+	margin-bottom: 4px;
+	font-weight: bold;
+}
+
+.ks-behalten__felder {
+	display: grid;
+	gap: 12px;
+	max-width: 340px;
+	margin-top: 14px;
+}
+
+/* ---------- Listen und Inhalt ---------- */
+
+.ks-liste {
+	margin: 12px 0;
+	border-top: 1px solid var(--color-border);
+}
+
+.ks-liste > li {
+	border-bottom: 1px solid var(--color-border);
+}
+
+.ks-liste__zeile {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 12px;
+	align-items: center;
+	min-height: 52px;
+	padding: 6px 8px;
+	color: var(--color-main-text);
+	line-height: 1.4;
+	text-decoration: none;
+}
+
+a.ks-liste__zeile:hover,
+.ks-inhalt__zeile:hover {
+	background: var(--color-background-hover);
+}
+
+.ks .ks-liste .icon-vue {
+	flex: none;
+	min-width: 0;
+	min-height: 0;
+}
+
+.ks-liste__haupt {
+	display: flex;
+	flex: 1 1 200px;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.ks-liste__neben {
+	color: var(--color-text-maxcontrast);
+	font-variant-numeric: tabular-nums;
+}
+
+.ks-liste__neben--spaet {
+	min-width: 130px;
+}
+
+.ks-standkopf {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;
+	align-items: flex-end;
+	justify-content: space-between;
+	margin-bottom: 16px;
+}
+
+.ks-standkopf h3 {
+	margin-top: 12px;
+}
+
+.ks-mehr {
+	margin: 16px 0;
+}
+
+.ks-mehr summary {
+	display: list-item;
+	width: fit-content;
+	padding: 10px 0;
+	cursor: pointer;
+}
+
+.ks-beispiele {
+	margin: 4px 0;
+	padding-inline-start: 12px;
+	border-inline-start: 2px solid var(--color-border-dark);
+	color: var(--color-text-maxcontrast);
+	overflow-wrap: anywhere;
+}
+
+.ks-weg ol {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	margin: 16px 0 8px;
+}
+
+.ks-weg li {
+	display: flex;
+	align-items: center;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.ks-weg li + li::before {
+	padding: 0 8px;
+	color: var(--color-text-maxcontrast);
+	content: '/';
+}
+
+.ks-weg a {
+	padding: 10px 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.ks-weg a[aria-current] {
+	font-weight: bold;
+	text-decoration: none;
+}
+
+.ks-suche {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: flex-end;
+	margin: 8px 0 12px;
+}
+
+.ks-suche > :first-child {
+	flex: 1 1 220px;
+	max-width: 420px;
+}
+
+.ks-auswahl {
+	position: sticky;
+	z-index: 2;
+	top: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 12px;
+	align-items: center;
+	padding: 8px 0;
+	background: var(--color-main-background);
+}
+
+.ks-inhalt__zeile {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	min-height: 48px;
+}
+
+.ks-inhalt__name {
+	display: flex;
+	flex: 1 1 0;
+	gap: 10px;
+	align-items: center;
+	min-width: 0;
+	min-height: 44px;
+	padding: 4px;
+	color: var(--color-main-text);
+	line-height: 1.35;
+	text-decoration: none;
+}
+
+.ks-inhalt__name .icon-vue {
+	color: var(--color-text-maxcontrast);
+}
+
+.ks-inhalt__name > span:last-child {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.ks-inhalt__name small {
+	display: block;
+	color: var(--color-text-maxcontrast);
+	font-size: 13px;
+}
+
+a.ks-inhalt__name:hover {
+	text-decoration: underline;
+}
+
+.ks-inhalt__zahl {
+	flex: none;
+	min-width: 72px;
+	color: var(--color-text-maxcontrast);
+	font-variant-numeric: tabular-nums;
+	text-align: end;
+}
+
+.ks-inhalt__zeit {
+	min-width: 170px;
+	padding-inline-end: 8px;
+}
+
+.ks-holen {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	padding-bottom: 8px;
+}
+
+.ks-holen fieldset {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+/* ---------- Rückholung der ganzen Nextcloud ---------- */
+
+.ks .ks-standwahl.v-select.select {
+	width: 100%;
+	max-width: 420px;
+	margin: 24px 0 20px;
+}
+
+.ks-vorschau__frage {
+	display: flex;
+	flex-direction: column;
+	margin: 20px 0 16px;
+}
+
+.ks-vorschau__frage strong {
+	font-size: 26px;
+	line-height: 1.3;
+}
+
+.ks-vorschau__alter {
+	font-size: 18px;
+}
+
+.ks-folge {
+	padding-inline-start: 22px;
+	list-style: decimal;
+}
+
+.ks-folge li {
+	max-width: var(--ks-lesebreite);
+	padding: 4px 0;
+	line-height: 1.5;
+}
+
+.ks-bestaetigen {
+	margin-top: 24px;
+}
+
+.ks-notweg {
+	margin-top: 32px;
+	border-top: 1px solid var(--color-border);
+}
+
+.ks-befehl {
+	margin: 8px 0 16px;
+}
+
+.ks-befehl__zeile {
+	display: flex;
+	gap: 4px;
+	align-items: center;
+	margin-top: 4px;
+}
+
+.ks-befehl code {
+	flex: 0 1 auto;
+	min-width: 0;
+	padding: 10px 12px;
+	border-radius: var(--border-radius-element);
+	background: var(--color-background-dark);
+	font-family: monospace;
+	font-size: 13px;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+
+/* ---------- schmal ---------- */
+
+@media (width <= 640px) {
+	.ks {
+		padding-top: 56px;
+	}
+
+	.ks .ks-reiter a {
+		padding: 0 6px;
+	}
+
+	.ks .ks-reiter ul {
+		column-gap: 0;
+	}
+
+	.ks-tage ol {
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+
+	.ks-zeilen > div {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.ks-gruppen {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.ks-liste__neben {
+		flex-basis: 100%;
+		padding-inline-start: 32px;
+	}
+
+	.ks-liste__neben--spaet,
+	.ks-inhalt__zeit {
+		display: none;
+	}
+
+	.ks-liste__zeile > .icon-vue:last-child {
+		display: none;
+	}
+
+	.ks-inhalt__zahl {
+		min-width: 56px;
+	}
+}

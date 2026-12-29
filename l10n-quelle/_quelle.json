@@ -1,0 +1,5567 @@
+{
+	"_hinweis": "Erzeugt von node ops/l10n.mjs sammeln – nicht von Hand ändern. Übersetzt wird in <sprache>.json.",
+	"texte": {
+		"_{count} backup has disappeared from the storage._::_{count} backups have disappeared from the storage._": {
+			"plural": true,
+			"fundstellen": [
+				"src/probleme.ts:115"
+			]
+		},
+		"_{count} external storage is not included, only its settings._::_{count} external storages are not included, only their settings._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:42"
+			]
+		},
+		"_{count} file belongs to a shared folder or external storage and was not overwritten._::_{count} files belong to a shared folder or external storage and were not overwritten._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:62",
+				"src/hinweise.ts:62"
+			]
+		},
+		"_{count} file could not be read and is missing._::_{count} files could not be read and are missing._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:32"
+			]
+		},
+		"_{count} file could not be written._::_{count} files could not be written._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:58",
+				"src/hinweise.ts:57"
+			]
+		},
+		"_{count} file is damaged in the backup and was not restored._::_{count} files are damaged in the backup and were not restored._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:57",
+				"src/hinweise.ts:56"
+			]
+		},
+		"_{count} file is too large to be backed up and is missing._::_{count} files are too large to be backed up and are missing._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:33"
+			]
+		},
+		"_{count} file kept changing during the backup. The last state read was kept._::_{count} files kept changing during the backup. The last state read was kept._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:38"
+			]
+		},
+		"_{count} file or folder could not be restored or was not taken over._::_{count} files or folders could not be restored or were not taken over._": {
+			"plural": true,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:61"
+			]
+		},
+		"_{count} file or folder does not belong to Nextcloud and was not taken over._::_{count} files or folders do not belong to Nextcloud and were not taken over._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:59"
+			]
+		},
+		"_{count} file or folder does not exist in this backup._::_{count} files or folders do not exist in this backup._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:55"
+			]
+		},
+		"_{count} file was deleted or moved during the backup._::_{count} files were deleted or moved during the backup._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:37"
+			]
+		},
+		"_{count} file was not replaced because the server does not have enough free space. The existing file was left as it is._::_{count} files were not replaced because the server does not have enough free space. The existing files were left as they are._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:59",
+				"src/hinweise.ts:58"
+			]
+		},
+		"_{count} file_::_{count} files_": {
+			"plural": true,
+			"fundstellen": [
+				"src/format.ts:88"
+			]
+		},
+		"_{count} folder could not be read and is missing._::_{count} folders could not be read and are missing._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:31"
+			]
+		},
+		"_{count} match._::_{count} matches._": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:277"
+			]
+		},
+		"_{count} name is not allowed here. The file was given a similar name._::_{count} names are not allowed here. The files were given similar names._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:60",
+				"src/hinweise.ts:60"
+			]
+		},
+		"_{count} special file, such as a socket, was left out._::_{count} special files, such as sockets, were left out._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:41"
+			]
+		},
+		"_{count} symbolic link was backed up as a link, without the files behind it._::_{count} symbolic links were backed up as links, without the files behind them._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:40"
+			]
+		},
+		"_{count} symbolic link was skipped._::_{count} symbolic links were skipped._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:63",
+				"src/hinweise.ts:63"
+			]
+		},
+		"_{when}: %n file restored as a test, no errors._::_{when}: %n files restored as a test, no errors._": {
+			"plural": true,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:182"
+			]
+		},
+		"_{when}: %n file restored as a test, with errors._::_{when}: %n files restored as a test, with errors._": {
+			"plural": true,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:183"
+			]
+		},
+		"_%n day ago_::_%n days ago_": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:97"
+			]
+		},
+		"_%n day_::_%n days_": {
+			"plural": true,
+			"fundstellen": [
+				"src/format.ts:84"
+			]
+		},
+		"_%n folder could not be read._::_%n folders could not be read._": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:279"
+			]
+		},
+		"_%n hour ago_::_%n hours ago_": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:96"
+			]
+		},
+		"_%n hour_::_%n hours_": {
+			"plural": true,
+			"fundstellen": [
+				"src/format.ts:84"
+			]
+		},
+		"_%n item selected_::_%n items selected_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:93"
+			]
+		},
+		"_%n minute_::_%n minutes_": {
+			"plural": true,
+			"fundstellen": [
+				"src/format.ts:81"
+			]
+		},
+		"_%n note about the database_::_%n notes about the database_": {
+			"plural": true,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:66"
+			]
+		},
+		"_%n note about this backup_::_%n notes about this backup_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:44"
+			]
+		},
+		"_%n path does not exist in this backup. Check the spelling, or try another backup:_::_%n paths do not exist in this backup. Check the spelling, or try another backup:_": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Command/Holen.php:78"
+			]
+		},
+		"_and %n more_::_and %n more_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:17"
+			]
+		},
+		"_Complete backup on %n day_::_Complete backup on %n days_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:50"
+			]
+		},
+		"_Complete Backup: the check found %n error_::_Complete Backup: the check found %n errors_": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:56"
+			]
+		},
+		"_failed on %n day_::_failed on %n days_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:52"
+			]
+		},
+		"_In {count} place there is now something else with the same name. It was left as it is._::_In {count} places there is now something else with the same name. It was left as it is._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:61",
+				"src/hinweise.ts:61"
+			]
+		},
+		"_incomplete on %n day_::_incomplete on %n days_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:51"
+			]
+		},
+		"_Incomplete, {count} gap_::_Incomplete, {count} gaps_": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:104"
+			]
+		},
+		"_Parts of {count} backup can no longer be read: {list}._::_Parts of {count} backups can no longer be read: {list}._": {
+			"plural": true,
+			"fundstellen": [
+				"src/probleme.ts:107"
+			]
+		},
+		"_Restore %n item_::_Restore %n items_": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:7"
+			]
+		},
+		"_Table \"%1$s\", column \"%2$s\": this type of database cannot store %n value exactly. The closest possible value was used._::_Table \"%1$s\", column \"%2$s\": this type of database cannot store %n values exactly. The closest possible values were used._": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:79"
+			]
+		},
+		"_The check found {count} missing or damaged item in the storage._::_The check found {count} missing or damaged items in the storage._": {
+			"plural": true,
+			"fundstellen": [
+				"src/probleme.ts:100"
+			]
+		},
+		"_The files of {count} account are outside the data directory and are missing._::_The files of {count} accounts are outside the data directory and are missing._": {
+			"plural": true,
+			"fundstellen": [
+				"src/hinweise.ts:36"
+			]
+		},
+		"_There is {count} newer backup that cannot be read._::_There are {count} newer backups that cannot be read._": {
+			"plural": true,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:19"
+			]
+		},
+		"“From another server” means: made by another Nextcloud, or by this one before it moved to this server.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:67"
+			]
+		},
+		"{done} of {total} tables": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:211"
+			]
+		},
+		"{duration} ago": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:10"
+			]
+		},
+		"{field} (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Feldeingabe.vue:75"
+			]
+		},
+		"{files}, {size}, of which {new} new": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:163"
+			]
+		},
+		"{needed}, {free} are free": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:62"
+			]
+		},
+		"{percent} off every storage plan for users of this app": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:81"
+			]
+		},
+		"{reason} Next attempt {when}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:79"
+			]
+		},
+		"{reason} The next attempt starts within the next 5 minutes.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:78"
+			]
+		},
+		"{used} of {total} used": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:193",
+				"src/seiten/Speicher.vue:215",
+				"src/seiten/Uebersicht.vue:191",
+				"src/seiten/Uebersicht.vue:197"
+			]
+		},
+		"{used} used": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:197"
+			]
+		},
+		"{when}: all data is present in the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:171"
+			]
+		},
+		"{when}: data is missing in the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:172"
+			]
+		},
+		"{when}: samples read back from the storage, no errors.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:176"
+			]
+		},
+		"{when}: samples read back from the storage, with errors.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:177"
+			]
+		},
+		"%1$s files or folders could not be restored. They are listed in %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:193"
+			]
+		},
+		"%1$s has changed the settings.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:76"
+			]
+		},
+		"8 groups of 5 characters. Upper or lower case does not matter.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:26"
+			]
+		},
+		"A backup or another task of this app is still running. Wait until it is finished or cancel it, then try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:37"
+			]
+		},
+		"A backup that cannot be read is damaged or was changed in the storage. The app does not use it and does not delete it. You can restore from the other backups.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:70"
+			]
+		},
+		"A cron job on the server is more reliable.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:144"
+			]
+		},
+		"A database row is larger than this database server accepts. Raise max_allowed_packet.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:61"
+			]
+		},
+		"A file or folder could not be written.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:53"
+			]
+		},
+		"A folder inside the data directory or the apps directory is a separate mount and cannot be swapped.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:52"
+			]
+		},
+		"A folder on a server you reach through SSH.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:66"
+			]
+		},
+		"A folder on another Nextcloud or any WebDAV server.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:65"
+			]
+		},
+		"A full restore needs the background job mode \"Cron\" or the command line.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:56"
+			]
+		},
+		"A new recovery key does not help if someone else already has the old one: the backup keeps its main key, and anyone who has opened it once can still read it. In that case set up a new, empty storage folder, make a new backup there and delete the old one.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:21"
+			]
+		},
+		"A password is set. It opens the backup in addition to the recovery key.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:27"
+			]
+		},
+		"A restore is already running.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:34"
+			]
+		},
+		"A restore of the whole Nextcloud was interrupted.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:57"
+			]
+		},
+		"A second drive or a mounted network drive.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:69"
+			]
+		},
+		"A setting is not correct.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Fehlertexte.php:32"
+			]
+		},
+		"A shared folder on a NAS or Windows server.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:67"
+			]
+		},
+		"Access key ID": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:104"
+			]
+		},
+		"Accounts and their files": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:37"
+			]
+		},
+		"Active until {date}": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:232"
+			]
+		},
+		"Active, can be cancelled every month": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:233"
+			]
+		},
+		"Add --ja to run this without a question.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:250"
+			]
+		},
+		"After that you are sent to this address. Sign in there as an administrator and confirm the connection:": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/VerbindenBefehl.php:52"
+			]
+		},
+		"After that, only the recovery key opens the backup on another server.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:106"
+			]
+		},
+		"After that, the restore can no longer be undone. Your backups are not affected.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:266"
+			]
+		},
+		"All backups": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:11"
+			]
+		},
+		"All devices and apps were signed out. Everyone has to sign in again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:77"
+			]
+		},
+		"All sessions and app passwords are removed. Everyone has to sign in again on all devices.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:109"
+			]
+		},
+		"Allow a connection without encryption": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:196"
+			]
+		},
+		"Almost connected. Confirm that this storage should be used.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:52"
+			]
+		},
+		"An earlier restore was interrupted. Continue it or undo it first.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:35"
+			]
+		},
+		"An invoice has been unpaid since %1$s.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:150"
+			]
+		},
+		"An unexpected error occurred. Details are in the Nextcloud log.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:108"
+			]
+		},
+		"Another action on this connection is still running. Try again shortly.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:41"
+			]
+		},
+		"Another backup or restore is already running.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:42",
+				"lib/Notification/Fehlertext.php:71"
+			]
+		},
+		"Another Nextcloud continues this backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:111"
+			]
+		},
+		"Another Nextcloud has taken over this backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:78"
+			]
+		},
+		"Another Nextcloud uses this storage folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:93"
+			]
+		},
+		"Another process has taken over this task.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:72"
+			]
+		},
+		"Another server has made the backups in this storage folder so far.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:41"
+			]
+		},
+		"Another server is working in this storage folder at the moment. Try again in 30 minutes at the latest.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:70"
+			]
+		},
+		"Another storage is already set up. Confirm that the storage from Nexthosting should replace it. The backups there are kept.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:46"
+			]
+		},
+		"Answer of the server: {text}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Fehlerkasten.vue:14",
+				"src/teile/Pruefschritte.vue:16"
+			]
+		},
+		"Anyone who has this key and access to the storage can read the whole backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:136"
+			]
+		},
+		"Apps": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:42"
+			]
+		},
+		"Apps (folder {number})": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:42"
+			]
+		},
+		"As of {when}": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:195",
+				"src/seiten/Speicher.vue:218"
+			]
+		},
+		"As soon as the first backup is finished, you can look into it here and restore files.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:30"
+			]
+		},
+		"As stated by the provider. Many accept us-east-1.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:101"
+			]
+		},
+		"At first one backup per day is kept, later one per week and then one per month. The 3 newest complete backups are always kept. Each one is a full state of your Nextcloud, but only changes take up space.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:22"
+			]
+		},
+		"At least 12 characters. Do not use the password of an account in this Nextcloud.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:33"
+			]
+		},
+		"Automatic backups are turned off.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:142"
+			]
+		},
+		"Back up again at a quieter time.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:39"
+			]
+		},
+		"Back up every day": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:8"
+			]
+		},
+		"Back up external storages where they are located.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:42"
+			]
+		},
+		"Back up now": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:26"
+			]
+		},
+		"Back up the whole Nextcloud now, or continue an unfinished backup": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Sichern.php:32"
+			]
+		},
+		"Back up these folders separately.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:36"
+			]
+		},
+		"Backing up files": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:80"
+			]
+		},
+		"Backing up the database": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:79"
+			]
+		},
+		"Backup": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:48"
+			]
+		},
+		"Backup %1$s does not stop any data from being removed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:251"
+			]
+		},
+		"Backup %1$s is incomplete: data is missing or damaged": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:145"
+			]
+		},
+		"Backup %1$s: %2$s files, %3$s. Newly read: %4$s files. Newly stored: %5$s.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Sichern.php:46"
+			]
+		},
+		"backup failed": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:60"
+			]
+		},
+		"Backup in progress": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:6"
+			]
+		},
+		"Backup of {date}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:16"
+			]
+		},
+		"Backup of %1$s (%2$s), Nextcloud %3$s, this server runs %4$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:119"
+			]
+		},
+		"Backup or path is not valid.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:56"
+			]
+		},
+		"Backup password": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:23",
+				"src/seiten/Optionen.vue:32",
+				"src/teile/BestehendeSicherung.vue:12",
+				"src/teile/BestehendeSicherung.vue:17"
+			]
+		},
+		"Backup, as shown by komplettsicherung:liste": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:36"
+			]
+		},
+		"Backups": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:88",
+				"src/seiten/Sicherungen.vue:13"
+			]
+		},
+		"Backups continue in the same storage folder. The next one reads all files again and takes longer.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:85"
+			]
+		},
+		"Backups currently go to another storage, not to Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:121"
+			]
+		},
+		"Backups go to": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:50"
+			]
+		},
+		"Backups kept now: daily %1$s, weekly %2$s, monthly %3$s.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:79"
+			]
+		},
+		"Backups that are gone and no longer expected: %1$s. The remaining backups are fine.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:158"
+			]
+		},
+		"Bring back the Nextcloud from before the restore?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:213"
+			]
+		},
+		"Bringing back the previous database": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:127"
+			]
+		},
+		"Bringing back the previous files": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:128"
+			]
+		},
+		"Bucket": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:102"
+			]
+		},
+		"Bucket name in the path": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:106"
+			]
+		},
+		"By command line": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:137"
+			]
+		},
+		"By connecting to Nexthosting, this server has taken over the access to the storage. The other server can no longer make backups there.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Lage.php:204"
+			]
+		},
+		"By hand": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:138"
+			]
+		},
+		"By schedule": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:136"
+			]
+		},
+		"Caches were left out. Nextcloud creates them again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:46"
+			]
+		},
+		"Can be cancelled every month": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:88"
+			]
+		},
+		"Cancel": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:53",
+				"src/seiten/Rueckholung.vue:30",
+				"src/teile/Holdialog.vue:53"
+			]
+		},
+		"Cancelled.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:84"
+			]
+		},
+		"Cannot be read": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:92"
+			]
+		},
+		"Change or disconnect": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:114"
+			]
+		},
+		"Change password": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:39"
+			]
+		},
+		"Change the storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:7",
+				"src/seiten/Speicher.vue:8"
+			]
+		},
+		"Check the free space and the quota of the account.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:58",
+				"src/hinweise.ts:57"
+			]
+		},
+		"Check the marked fields.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:64"
+			]
+		},
+		"Check the overview of the backups and whether background jobs run through system cron.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:53"
+			]
+		},
+		"Check the path, or try another backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:55"
+			]
+		},
+		"Check the storage: list all data, read a part of it and fetch 20 random files": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:63"
+			]
+		},
+		"Check whether everything is as expected. The state before the restore is still on this server as a safety copy and takes up space.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:59"
+			]
+		},
+		"Check who else has access to the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:118"
+			]
+		},
+		"Check who else has access to the storage. Until {date}, nothing is removed there, so that you can bring back what is missing.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:117"
+			]
+		},
+		"Checked": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:72"
+			]
+		},
+		"Checking requirements": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:116"
+			]
+		},
+		"Checking what a restore would do. Nothing is changed…": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:124"
+			]
+		},
+		"Choose another storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:41"
+			]
+		},
+		"Choose one of the options.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:105"
+			]
+		},
+		"Choose something else": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:68"
+			]
+		},
+		"Chosen storage: {name}": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:37"
+			]
+		},
+		"Clean up": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:75"
+			]
+		},
+		"Clear search": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:79"
+			]
+		},
+		"Clear selection": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:98"
+			]
+		},
+		"Code for support: {code}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:11"
+			]
+		},
+		"Compare the fingerprint with the one your provider states. After that, only this server is accepted.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:138"
+			]
+		},
+		"Complete": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:48"
+			]
+		},
+		"complete backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:51",
+				"src/teile/Tagesreihe.vue:58"
+			]
+		},
+		"Complete Backup": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:36",
+				"lib/Settings/AdminSection.php:35",
+				"src/Einstellungen.vue:9",
+				"src/Einstellungen.vue:32",
+				"src/Einstellungen.vue:33",
+				"appinfo/info.xml:9"
+			]
+		},
+		"Complete Backup: an old key file was in the storage": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:84"
+			]
+		},
+		"Complete Backup: connected to Nexthosting": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:48"
+			]
+		},
+		"Complete Backup: more than %1$s %% of the storage is used": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:58"
+			]
+		},
+		"Complete Backup: no complete backup for more than 48 hours": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:52"
+			]
+		},
+		"Complete Backup: storage from Nexthosting": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:36"
+			]
+		},
+		"Complete Backup: the access key for the storage is no longer valid": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:59"
+			]
+		},
+		"Complete Backup: the backup failed": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:48"
+			]
+		},
+		"Complete Backup: the connection to Nexthosting has ended": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:51"
+			]
+		},
+		"Complete Backup: the settings now protect your backups less": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:74"
+			]
+		},
+		"Complete Backup: the storage area of this Nextcloud no longer exists": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:60"
+			]
+		},
+		"Complete Backup: the storage at Nexthosting is locked": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:56"
+			]
+		},
+		"Complete Backup: the storage contract ends on %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:57"
+			]
+		},
+		"Complete Backup: the storage contract has ended": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:54",
+				"lib/Nexthosting/Notifier.php:55"
+			]
+		},
+		"Complete Backup: the storage is %1$s %% full": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:60"
+			]
+		},
+		"Complete Backup: the storage is locked": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:64"
+			]
+		},
+		"Complete Backup: this server makes no backups": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:69"
+			]
+		},
+		"Confirm": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:73"
+			]
+		},
+		"Confirm that the connection may be unencrypted, or choose FTPS.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:158"
+			]
+		},
+		"Confirm the key": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:91"
+			]
+		},
+		"Confirm your recovery key": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:8"
+			]
+		},
+		"Connect": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:113"
+			]
+		},
+		"Connect the storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:124"
+			]
+		},
+		"Connect this Nextcloud to storage from Nexthosting": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/VerbindenBefehl.php:39"
+			]
+		},
+		"Connect with Nexthosting": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingKnopf.vue:15"
+			]
+		},
+		"Connect your storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:123"
+			]
+		},
+		"Connected to Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:51"
+			]
+		},
+		"Connected to the customer account %1$s. Is this your account?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:65"
+			]
+		},
+		"Connected, but the storage did not pass the test. It is not used yet. Try again shortly.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:47"
+			]
+		},
+		"Connecting to Nexthosting is not possible at the moment. Try again later.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:25"
+			]
+		},
+		"Contents": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:55"
+			]
+		},
+		"Continue": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:46"
+			]
+		},
+		"Continue an interrupted restore": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:56"
+			]
+		},
+		"Continue at Nexthosting": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:65"
+			]
+		},
+		"Continue it, or go back to the state before the restore.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:39"
+			]
+		},
+		"Continue or undo it. No backups are made until then.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:57"
+			]
+		},
+		"Continue the backup here": {
+			"plural": false,
+			"fundstellen": [
+				"src/fuehrung.ts:31",
+				"src/seiten/Einrichtung.vue:63",
+				"src/seiten/Uebersicht.vue:26",
+				"src/teile/AndereNextcloud.vue:17"
+			]
+		},
+		"Contract": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:75"
+			]
+		},
+		"Copied": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Befehl.vue:19",
+				"src/teile/Schluesselschritt.vue:35"
+			]
+		},
+		"Copy": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:35"
+			]
+		},
+		"Copy command": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Befehl.vue:12"
+			]
+		},
+		"Create a new key": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:114"
+			]
+		},
+		"Create a new recovery key": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:63"
+			]
+		},
+		"Create a new recovery key?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:112"
+			]
+		},
+		"Create the recovery key": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/SpeicherErkennen.vue:21"
+			]
+		},
+		"Created on {date}. It replaces all earlier recovery keys of this backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:134"
+			]
+		},
+		"Creates a folder “Restored …” in the files of the account they belong to. Nothing is overwritten.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:27"
+			]
+		},
+		"Creates a folder “Restored …” in your own files. Nothing is overwritten.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:34"
+			]
+		},
+		"Customer account": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:57"
+			]
+		},
+		"Damaged": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:53",
+				"src/hinweise.ts:95"
+			]
+		},
+		"Damaged means: at the last check, some data of this backup was missing in the storage. Files affected by this cannot be restored from it, everything else can.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:116"
+			]
+		},
+		"Data belonging to backup %1$s from %2$s can no longer be found. Until %3$s, nothing is removed from the storage, so that you can bring it back, for example from the trash bin of the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:234"
+			]
+		},
+		"Data in the storage is damaged or has been changed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:90"
+			]
+		},
+		"Data in the storage is damaged. Checking whether this backup is affected": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:117"
+			]
+		},
+		"Data in the storage is missing or damaged, and it is not clear yet whether this backup is affected. It is checked before anything is changed. To check all backups, run: occ %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:146"
+			]
+		},
+		"Data in the storage is missing or damaged. \"Not checked\" means: it is not clear yet whether this backup is affected. To find out, run: occ %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:61"
+			]
+		},
+		"Data in the storage is missing or damaged. The next backup reads all files again and replaces what it can. Older backups may stay incomplete.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:57"
+			]
+		},
+		"Data in the storage is missing or damaged. Whether this backup is affected is checked first, before anything is changed. If it is, the restore stops and you decide again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:35"
+			]
+		},
+		"Data in the storage is missing or damaged. Which backups are affected is not clear yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:102"
+			]
+		},
+		"Data in the storage is missing or damaged. Which backups are affected is not clear yet. The next check or backup finds out. You can restore now: the backup you choose is checked before anything is changed.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:121"
+			]
+		},
+		"Data is missing in the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:89"
+			]
+		},
+		"Data of this backup is missing or damaged in the storage. Nothing was changed. Choose another backup, or confirm that you want to restore this one anyway.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:43"
+			]
+		},
+		"Data of this backup is missing or damaged in the storage. What cannot be read will be missing after the restore.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:143"
+			]
+		},
+		"Data processing agreement under the GDPR included": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:86"
+			]
+		},
+		"Database: %1$s tables, %2$s rows": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:131"
+			]
+		},
+		"Date is in the future": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:101"
+			]
+		},
+		"Delete the file": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:63"
+			]
+		},
+		"Delete the safety copy": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:266"
+			]
+		},
+		"Delete the safety copy of the previous Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:58"
+			]
+		},
+		"Delete the safety copy?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:266"
+			]
+		},
+		"Deleted backups can be recovered for 7 days": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:85"
+			]
+		},
+		"Deleted files": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:53"
+			]
+		},
+		"Details": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:57"
+			]
+		},
+		"Disconnect": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:130",
+				"src/seiten/Speicher.vue:317"
+			]
+		},
+		"Disconnect the storage?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:317"
+			]
+		},
+		"Disconnected on this Nextcloud. nexthosting.net did not respond, so remove the connection in the customer area as well.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:56"
+			]
+		},
+		"Disconnected on this Nextcloud. nexthosting.net did not respond, so remove the connection in the customer area as well. Your backups and your contract at Nexthosting are kept.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:57"
+			]
+		},
+		"Disconnected. Your backups and your contract at Nexthosting are kept.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:54"
+			]
+		},
+		"Disconnected. Your contract at Nexthosting has already ended.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:55"
+			]
+		},
+		"Do not ask for confirmation": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:61"
+			]
+		},
+		"Do you already have a backup made with this app? Choose the storage it is in. You can then open it and restore from it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:33"
+			]
+		},
+		"Domain or workgroup": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:166"
+			]
+		},
+		"Download": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:23"
+			]
+		},
+		"Each backup is a full state of your Nextcloud. Open one to look for files and restore them.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:36"
+			]
+		},
+		"Edit access data": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:124"
+			]
+		},
+		"Encrypted backups of your whole Nextcloud to your own storage, with restore": {
+			"plural": false,
+			"fundstellen": [
+				"appinfo/info.xml:10"
+			]
+		},
+		"Encryption": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:148"
+			]
+		},
+		"Ended": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:229"
+			]
+		},
+		"Ended, backups are kept until {date}": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:230"
+			]
+		},
+		"Enter a number between 1 and 65535.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:98"
+			]
+		},
+		"Enter an address that starts with https://": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:194"
+			]
+		},
+		"Enter it again. The saved one is only sent to the server and account it was saved for.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Feldeingabe.vue:81"
+			]
+		},
+		"Enter only the name of the share, without server and folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:162"
+			]
+		},
+		"Enter only the server name or IP address.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:135"
+			]
+		},
+		"Enter the address without user name, password or additions after “?”.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:198"
+			]
+		},
+		"Enter the full path, starting with a slash.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Ordnerpruefung.php:33"
+			]
+		},
+		"Enter your password to confirm this connection.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:48"
+			]
+		},
+		"Everything in this Nextcloud will be replaced. The current state is kept as a safety copy. Continue?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:167"
+			]
+		},
+		"Everything is encrypted on this server before it is sent. For this, a recovery key is created now, which you save in the next step.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/SpeicherErkennen.vue:14"
+			]
+		},
+		"Everything is encrypted on this server before it is sent. Nexthosting cannot read any of it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:83"
+			]
+		},
+		"Everything is fine, delete the safety copy": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:81"
+			]
+		},
+		"Everything is fine.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:159"
+			]
+		},
+		"failed": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Pruefschritte.vue:34"
+			]
+		},
+		"Fetch the key again": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:45"
+			]
+		},
+		"Fetch the key from the server": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:45"
+			]
+		},
+		"Fetching apps": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:121"
+			]
+		},
+		"Fetching files": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:120"
+			]
+		},
+		"Fetching themes": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:122"
+			]
+		},
+		"Files": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:48",
+				"src/pfade.ts:52"
+			]
+		},
+		"Files checked": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:23"
+			]
+		},
+		"Files in the storage: %1$s missing or changed, %2$s unknown. Missing backups: %3$s.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:115"
+			]
+		},
+		"Files restored": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:26"
+			]
+		},
+		"Files that were already restored stay where they are.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:89"
+			]
+		},
+		"Files were still being moved when the backup ended. One of them may be missing.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:39"
+			]
+		},
+		"Files with the same name are replaced by the version from the backup. Newer files with other names stay.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:42"
+			]
+		},
+		"Files, accounts, shares, calendars, apps and settings are replaced by those from the backup. Everything that was changed since then is no longer visible.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:45"
+			]
+		},
+		"Files, database, apps and settings of this Nextcloud, encrypted and ready to restore. This takes about 5 minutes.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:9"
+			]
+		},
+		"Fill in this field.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:86",
+				"lib/Ziel/Eingabepruefung.php:119"
+			]
+		},
+		"Finishing the backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:82"
+			]
+		},
+		"Folder": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:177",
+				"lib/Ziel/Zielarten.php:183"
+			]
+		},
+		"Folder for %1$s: %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:71"
+			]
+		},
+		"Folder in the backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:52"
+			]
+		},
+		"Folder on this server": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:69"
+			]
+		},
+		"For another Nextcloud, create an app password there under Settings → Security.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:117"
+			]
+		},
+		"For another Nextcloud: https://cloud.example.com/remote.php/dav/files/USERNAME": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:115"
+			]
+		},
+		"For example https://s3.example.com, without the bucket name.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:100"
+			]
+		},
+		"For older storage without SFTP. Choose FTPS whenever the server offers it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:68"
+			]
+		},
+		"For storage that does not allow deleting. Old backups are kept forever, and the space used keeps growing.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:38"
+			]
+		},
+		"For the worst case: a failed update, a lost server, or a new empty Nextcloud. First you see what will happen, then you decide. If you only need single files, open them in a backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:101"
+			]
+		},
+		"Free of charge, with every function and without limits. You can switch at any time.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:31"
+			]
+		},
+		"Free space needed": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:61"
+			]
+		},
+		"Free space needed: %1$s, available: %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:132"
+			]
+		},
+		"Free up space on the server, then restore them again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:59",
+				"src/hinweise.ts:58"
+			]
+		},
+		"From another server": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:131"
+			]
+		},
+		"From the backup of {date}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:11"
+			]
+		},
+		"From this page, a full restore needs the background job mode “Cron”. You can use the command line below instead.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:103"
+			]
+		},
+		"FTP or FTPS": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:68"
+			]
+		},
+		"FTPS (usual, port 21)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:149"
+			]
+		},
+		"FTPS, encrypted from the start (port 990)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:150"
+			]
+		},
+		"Full path, for example /mnt/backup. The folder must exist, and the web server user must be able to write to it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:177"
+			]
+		},
+		"Get more space or keep fewer backups.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:47"
+			]
+		},
+		"Get more space or keep fewer backups. Until {date}, data of a damaged or missing backup is kept, so space may only become free after that.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:45"
+			]
+		},
+		"Get more space.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:42"
+			]
+		},
+		"Get more space. Data in the storage is damaged, so older backups may be kept and not make room.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:38"
+			]
+		},
+		"Get more space. The app is set to remove nothing from this storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:35"
+			]
+		},
+		"Get more storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:84",
+				"src/seiten/Speicher.vue:250"
+			]
+		},
+		"Go back to the backup of": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:115"
+			]
+		},
+		"Go to restore": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:54"
+			]
+		},
+		"Go to storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:53",
+				"src/seiten/Uebersicht.vue:17"
+			]
+		},
+		"Go to the invoice": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:249"
+			]
+		},
+		"Gone: backup %1$s from %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:213"
+			]
+		},
+		"Group {number} of 8": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:57"
+			]
+		},
+		"Host key of the server": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:138"
+			]
+		},
+		"How long backups are kept": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:20"
+			]
+		},
+		"I do not have it. Create a new key": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:82"
+			]
+		},
+		"I have saved the key": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:43"
+			]
+		},
+		"ID of the backup, see komplettsicherung:liste": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:54"
+			]
+		},
+		"If Nextcloud no longer starts or stays in maintenance mode, this undoes an interrupted restore. It works without Nextcloud:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:140"
+			]
+		},
+		"If the restore is interrupted and Nextcloud does not come back, this continues it:": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:176"
+			]
+		},
+		"If the server itself is gone: install the same version of Nextcloud on a new one, add this app, connect the same storage and enter the recovery key.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:143"
+			]
+		},
+		"If this page does not work: restore from the command line": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:136"
+			]
+		},
+		"If this server should make the backups, connect it to the storage again on the settings page and take over the storage folder there.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:31"
+			]
+		},
+		"If this server should make the backups, take over the storage folder on the settings page or with \"occ komplettsicherung:uebernehmen\".": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:26"
+			]
+		},
+		"If this was not intended, change the settings back and check who has administrator access.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:80"
+			]
+		},
+		"If you confirm, these backups are no longer expected, and data that only they need is removed from the storage. They can then no longer be restored, even if they reappear.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:222"
+			]
+		},
+		"If you know why the backups are gone, add --fehlende-vergessen. Otherwise no data is removed in the storage for 14 days.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:117",
+				"lib/Command/Pruefen.php:246"
+			]
+		},
+		"If you take over, only this server makes backups there, and the other one stops. This server then also removes old backups of the other one, according to its own rules. If both should keep making backups, give each of them its own storage folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:51"
+			]
+		},
+		"In the meantime, another server has started to make the backups in this storage folder. Nothing was changed. Check which server it is now and confirm again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:95"
+			]
+		},
+		"Incomplete": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:104"
+			]
+		},
+		"incomplete backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:59"
+			]
+		},
+		"Internal data of Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:45"
+			]
+		},
+		"Is created if it does not exist.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:183"
+			]
+		},
+		"Is this your customer account at Nexthosting?": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:18"
+			]
+		},
+		"It goes into maintenance mode for a short time.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:259"
+			]
+		},
+		"It is in maintenance mode and does not answer. This is normal. Keep this page open, it continues by itself. Duration so far: {duration}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:15"
+			]
+		},
+		"It was deleted at Nexthosting. Connect again to create a new one.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:60"
+			]
+		},
+		"It was started on {date}. Open it with its recovery key to continue it or to restore from it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:8"
+			]
+		},
+		"Keep it outside this Nextcloud, for example printed in a safe or in a password manager. It is shown only now.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:39"
+			]
+		},
+		"Keep the current storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:20"
+			]
+		},
+		"Known after the first backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:208"
+			]
+		},
+		"Last 14 days": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:8"
+			]
+		},
+		"Last backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:61"
+			]
+		},
+		"Last complete backup: {when}, {duration} ago.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:157"
+			]
+		},
+		"Last complete backup: {when}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:158"
+			]
+		},
+		"less than a minute": {
+			"plural": false,
+			"fundstellen": [
+				"src/format.ts:78"
+			]
+		},
+		"less than an hour ago": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:95"
+			]
+		},
+		"List all backups in the storage": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:32"
+			]
+		},
+		"List files": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:46"
+			]
+		},
+		"Lists all backups with their IDs:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:137"
+			]
+		},
+		"Loading and verifying the database": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:123"
+			]
+		},
+		"Loading the list from the storage…": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:107",
+				"src/seiten/Sicherungen.vue:21"
+			]
+		},
+		"Loading…": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:15",
+				"src/teile/Speicherwahl.vue:36",
+				"src/teile/StandInhalt.vue:89"
+			]
+		},
+		"Locked": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:227"
+			]
+		},
+		"Log files were left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:50"
+			]
+		},
+		"Look at the copy you saved and enter these two groups. This makes sure that you can really find it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:52"
+			]
+		},
+		"Looking at it and restoring from it changes nothing for the other server.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Lage.php:205"
+			]
+		},
+		"Looking into the storage…": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/SpeicherErkennen.vue:9"
+			]
+		},
+		"Merging settings": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:124"
+			]
+		},
+		"More than %1$s %% of the storage is used.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:171"
+			]
+		},
+		"Name of a backup with parts that can no longer be read: remove the data that can no longer be found because of this now, not only after 14 days.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:66"
+			]
+		},
+		"Name the backup to restore. See komplettsicherung:liste.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:110"
+			]
+		},
+		"Needed for private addresses such as 192.168.…": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:188"
+			]
+		},
+		"Never delete anything": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:39"
+			]
+		},
+		"New backup password": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:32"
+			]
+		},
+		"New folder in my files": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:35"
+			]
+		},
+		"New folder in the same account": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:28"
+			]
+		},
+		"Newer backups that cannot be read: %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:129"
+			]
+		},
+		"Newly uploaded": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:32"
+			]
+		},
+		"Next attempt in %1$s seconds.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Grundbefehl.php:60"
+			]
+		},
+		"Next backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:68"
+			]
+		},
+		"Nextcloud does not respond. Check your connection and try again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/api.ts:74"
+			]
+		},
+		"Nextcloud does this in the background. You can close this page.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:26",
+				"src/teile/Laufkarte.vue:82"
+			]
+		},
+		"Nextcloud goes into maintenance mode. Nobody can use it until the restore is finished.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:44"
+			]
+		},
+		"Nextcloud is being restored": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:13"
+			]
+		},
+		"Nextcloud is in maintenance mode.": {
+			"plural": false,
+			"fundstellen": [
+				"src/api.ts:71"
+			]
+		},
+		"Nextcloud may not write to this folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Ordnerpruefung.php:54"
+			]
+		},
+		"Nextcloud only does background work while someone uses it. Backups can start late and take long.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:144"
+			]
+		},
+		"Nextcloud only does background work while someone uses it. For reliable backups, set up a cron job on the server.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:71"
+			]
+		},
+		"Nextcloud reports an error. Details are in the Nextcloud log.": {
+			"plural": false,
+			"fundstellen": [
+				"src/api.ts:76"
+			]
+		},
+		"Nextcloud then goes into maintenance mode. Tell the people who are using it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:26"
+			]
+		},
+		"Nextcloud: {address}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:132"
+			]
+		},
+		"Nexthosting cannot send you back to the address of this Nextcloud. Open your Nextcloud with https:// and try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:27"
+			]
+		},
+		"Nexthosting could not set up access to the storage. Connect again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:37"
+			]
+		},
+		"Nexthosting did not accept the request. Update the app and try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:28"
+			]
+		},
+		"Nexthosting did not answer. Try again later. Backups are not affected by this.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:272"
+			]
+		},
+		"Nexthosting did not say which customer account the storage belongs to. If you do not know about this connection, end it in the settings of the app.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:49"
+			]
+		},
+		"Nexthosting did not say which customer account this storage belongs to. Confirm only if you or a colleague just agreed to this connection at Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:66"
+			]
+		},
+		"Nexthosting does not know this connection any more. Connect again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:38"
+			]
+		},
+		"Nexthosting has ended the connection.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:77"
+			]
+		},
+		"Nexthosting runs, updates and monitors the storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:87"
+			]
+		},
+		"nexthosting.net cannot be reached. Check whether this server can open connections to the internet, then try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:40"
+			]
+		},
+		"nexthosting.net has not responded for a while. These figures may be out of date. Backups are not affected by this.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:127"
+			]
+		},
+		"No": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:56"
+			]
+		},
+		"No access data to look up or type in": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:84"
+			]
+		},
+		"no backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Tagesreihe.vue:61"
+			]
+		},
+		"No backup storage is connected.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:39"
+			]
+		},
+		"No backups are made any more. Choose another storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:55"
+			]
+		},
+		"No backups are made any more. Your existing backups are kept until %1$s and are then deleted for good. You can resume the storage before then. The link is on the settings page of the app.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:54"
+			]
+		},
+		"No backups are made to this storage any more. Connect again or choose another storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:52"
+			]
+		},
+		"No backups are made to this storage any more. Connect again or choose another storage. Your backups are not deleted by this.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:53"
+			]
+		},
+		"No backups are made until it is unlocked. The usual reason is an unpaid invoice.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:56"
+			]
+		},
+		"No backups are made until you renew the key in the settings of the app.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:59"
+			]
+		},
+		"No backups can be made to this storage after that. Choose another storage in time.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:57"
+			]
+		},
+		"No backups yet": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:29"
+			]
+		},
+		"No longer expect backups that have disappeared from the storage. Otherwise no data is removed there for 14 days.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:65"
+			]
+		},
+		"No more backups are made there. Connect again or use another storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/logik.ts:133"
+			]
+		},
+		"No secure connection to the server is possible.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:34"
+			]
+		},
+		"No storage is set up yet.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:73",
+				"lib/Ziel/ZielFabrik.php:59"
+			]
+		},
+		"No, continue backing up": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:63"
+			]
+		},
+		"No, do not use it": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:43"
+			]
+		},
+		"None": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:151"
+			]
+		},
+		"Not checked": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:54"
+			]
+		},
+		"Not checked yet": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:98"
+			]
+		},
+		"Not finished at Nexthosting yet": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:50"
+			]
+		},
+		"Not known": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:201"
+			]
+		},
+		"Not known yet. Select “Update the figures”.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:204"
+			]
+		},
+		"Not possible while a backup or restore is running.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:117"
+			]
+		},
+		"Not restored (%1$s): %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:64"
+			]
+		},
+		"Not scheduled": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:69"
+			]
+		},
+		"not tested": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Pruefschritte.vue:35"
+			]
+		},
+		"Not yet. After every backup the app checks by itself whether everything has arrived.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:79"
+			]
+		},
+		"Note from the server: {code}": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:64"
+			]
+		},
+		"Notes": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:34"
+			]
+		},
+		"Nothing found.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:277"
+			]
+		},
+		"Now run: occ upgrade": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:201"
+			]
+		},
+		"Object storage as primary storage is not supported.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:58"
+			]
+		},
+		"Object storage of any provider that supports the S3 protocol.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:64"
+			]
+		},
+		"Old versions": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:54"
+			]
+		},
+		"One per day (days)": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:86"
+			]
+		},
+		"One per month (months)": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:88"
+			]
+		},
+		"One per week (weeks)": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:87"
+			]
+		},
+		"Only look and restore single files": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:60"
+			]
+		},
+		"Only show what would happen": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:55"
+			]
+		},
+		"Open backups": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:111",
+				"src/seiten/Rueckholung.vue:101"
+			]
+		},
+		"Open basic settings": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:64",
+				"src/probleme.ts:144"
+			]
+		},
+		"Open the customer area": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:252"
+			]
+		},
+		"Open the folder": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holergebnis.vue:14"
+			]
+		},
+		"Open the settings page of this app, connect the storage that holds the backups, and enter the recovery key or the password. Then try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:95"
+			]
+		},
+		"Open this address in your browser and follow the steps there:": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/VerbindenBefehl.php:50"
+			]
+		},
+		"Open this backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:39"
+			]
+		},
+		"Open with": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:10"
+			]
+		},
+		"Opens nexthosting.net. This Nextcloud then sends its address, name and language and the version of this app. Nothing is sent before you click.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingKnopf.vue:39"
+			]
+		},
+		"Opens nexthosting.net. This Nextcloud then sends its address, name and language, the version of this app and the size of its files ({size}), so that you are offered the right amount of storage. Nothing is sent before you click.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingKnopf.vue:38"
+			]
+		},
+		"Optional: a password that also opens the backup, in case the recovery key is not at hand.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:28"
+			]
+		},
+		"Or this continues it:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:141"
+			]
+		},
+		"Oracle databases are not supported.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:76"
+			]
+		},
+		"Order it, agree once, and this Nextcloud is connected.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:16"
+			]
+		},
+		"Original place": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:43"
+			]
+		},
+		"Other storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:11"
+			]
+		},
+		"Otherwise sign-ins and app passwords from the backup work again, including those that were revoked since then. Choose this if an account or device was stolen.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:78"
+			]
+		},
+		"Output as JSON": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:33"
+			]
+		},
+		"Overview": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:87"
+			]
+		},
+		"Parts of backup %1$s from %2$s can no longer be read. If you confirm, data that can no longer be found because of this and that no other backup needs is removed from the storage. It can then no longer be restored, even if the missing parts reappear. Everything in this backup that can still be read is kept.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:256"
+			]
+		},
+		"Parts of the new backup are missing in the storage. Check the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:86"
+			]
+		},
+		"Parts of unfinished transfers were left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:49"
+			]
+		},
+		"passed": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Pruefschritte.vue:33"
+			]
+		},
+		"Passphrase of the key": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:136"
+			]
+		},
+		"Password": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:117",
+				"lib/Ziel/Zielarten.php:131",
+				"lib/Ziel/Zielarten.php:134",
+				"lib/Ziel/Zielarten.php:155",
+				"lib/Ziel/Zielarten.php:168"
+			]
+		},
+		"Password and recovery key cannot be changed while a backup or restore is running.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:68"
+			]
+		},
+		"Paths in the backup, e.g. daten/alice/files/Photos, or daten/alice for all files of a user": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:37"
+			]
+		},
+		"Permanently delete the safety copy of the previous Nextcloud? The restore can then no longer be undone.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:225"
+			]
+		},
+		"PHP on this server was built without FTP support.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:68"
+			]
+		},
+		"Port": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:128",
+				"lib/Ziel/Zielarten.php:147"
+			]
+		},
+		"Preparing": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:78"
+			]
+		},
+		"Preview images were left out. Nextcloud creates them again when needed.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:45"
+			]
+		},
+		"Print": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:29"
+			]
+		},
+		"Private key": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:132",
+				"lib/Ziel/Zielarten.php:135"
+			]
+		},
+		"Read all data completely. This downloads the whole backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:64"
+			]
+		},
+		"Read all files again, even unchanged ones": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Sichern.php:33"
+			]
+		},
+		"Read part of the file": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:55"
+			]
+		},
+		"Read the file and compare it": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:54"
+			]
+		},
+		"Read: %1$s packs, %2$s damaged": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:126"
+			]
+		},
+		"Reading files again that changed in the meantime": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:81"
+			]
+		},
+		"Really remove. Without the recovery key nobody can open the backups after that.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Entfernen.php:48"
+			]
+		},
+		"Really take over, with the value that the command shows without this option. The other server then stops making backups there.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Uebernehmen.php:37"
+			]
+		},
+		"Recovery key": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:114",
+				"src/seiten/Optionen.vue:54",
+				"src/teile/BestehendeSicherung.vue:11",
+				"src/teile/BestehendeSicherung.vue:24",
+				"src/teile/Schluesselschritt.vue:13"
+			]
+		},
+		"Recovery key for the backup of {name}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:89",
+				"src/teile/Schluesselschritt.vue:156"
+			]
+		},
+		"Region": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:101"
+			]
+		},
+		"Remove all sessions and app passwords; everyone has to sign in again": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:59"
+			]
+		},
+		"Remove password": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:45",
+				"src/seiten/Optionen.vue:106"
+			]
+		},
+		"Remove the backup password?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:106"
+			]
+		},
+		"Remove the keys, the storage credentials and the history of the backups from this server. The backups in the storage are kept.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Entfernen.php:47"
+			]
+		},
+		"Removed. The backups in the storage are unchanged.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Entfernen.php:77"
+			]
+		},
+		"Renew the access key": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:43"
+			]
+		},
+		"Replace the file": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:59"
+			]
+		},
+		"Replace this whole Nextcloud with a backup: files, database, apps and settings": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:53"
+			]
+		},
+		"Restore": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:89",
+				"src/teile/Holdialog.vue:59",
+				"src/teile/StandInhalt.vue:95"
+			]
+		},
+		"RESTORE": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:127"
+			]
+		},
+		"Restore everything": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:26"
+			]
+		},
+		"Restore files, folders or all files of a user from a backup": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:35"
+			]
+		},
+		"Restore in progress": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:6"
+			]
+		},
+		"Restore into a new folder of this user instead of the owner": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:38"
+			]
+		},
+		"Restore the backup even if data of it is missing or damaged in the storage": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:60"
+			]
+		},
+		"Restore the whole Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:8"
+			]
+		},
+		"Restore these files into a new folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:61",
+				"lib/Notification/Fehlertext.php:62",
+				"src/hinweise.ts:61",
+				"src/hinweise.ts:62"
+			]
+		},
+		"Restore this damaged backup anyway?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:242"
+			]
+		},
+		"Restore this Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:57",
+				"src/teile/Vorschaukarte.vue:98"
+			]
+		},
+		"Restore to the original place and replace existing files. Without this option a new folder is created.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:39"
+			]
+		},
+		"Restored": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Dateien/Rueckhollauf.php:293"
+			]
+		},
+		"Restored {when}: {files}, {size}. You will find everything in a new folder “Restored …” of each account.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holergebnis.vue:48"
+			]
+		},
+		"Restored {when}: {files}, {size}. You will find everything in the folder “{folder}” of {account}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holergebnis.vue:47"
+			]
+		},
+		"Restored to the original place {when}: {files}, {size}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holergebnis.vue:44"
+			]
+		},
+		"Restored: %1$s files, %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:68"
+			]
+		},
+		"Restores this Nextcloud:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:139"
+			]
+		},
+		"Restoring files": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:84"
+			]
+		},
+		"Resume the storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:84",
+				"src/seiten/Speicher.vue:251"
+			]
+		},
+		"Run the backup again. If it happens again, look in the Nextcloud log.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:35"
+			]
+		},
+		"S3 storage": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:64"
+			]
+		},
+		"Safety copies of earlier restores were left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:43"
+			]
+		},
+		"Save": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:18"
+			]
+		},
+		"Save and start the first backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:73"
+			]
+		},
+		"Save your recovery key": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:8"
+			]
+		},
+		"Saved": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:47",
+				"src/teile/Zeitplan.vue:56"
+			]
+		},
+		"Saved. Leave it empty to keep it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Feldeingabe.vue:82"
+			]
+		},
+		"Schedule": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:115",
+				"src/seiten/Optionen.vue:13"
+			]
+		},
+		"Search": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:76"
+			]
+		},
+		"Search in this folder and below": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:69"
+			]
+		},
+		"Searching… {files} looked at so far": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:83"
+			]
+		},
+		"Secret access key": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:105"
+			]
+		},
+		"See what is missing": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:123",
+				"src/teile/Vorschaukarte.vue:39"
+			]
+		},
+		"Select {name}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:106"
+			]
+		},
+		"Server": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:127",
+				"lib/Ziel/Zielarten.php:146",
+				"lib/Ziel/Zielarten.php:164"
+			]
+		},
+		"Server address": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:100"
+			]
+		},
+		"Server-side encryption is turned on. The backup can be used for a full restore, but not for single files.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:147"
+			]
+		},
+		"Server-side encryption is turned on. You can look into the backup, but only restore it as a whole.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:49"
+			]
+		},
+		"Servers in Germany": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:82"
+			]
+		},
+		"Sessions and app passwords from the backup are valid again, including those revoked since then.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:110"
+			]
+		},
+		"Set password": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:39"
+			]
+		},
+		"Set up a cron job on the server that runs every 5 minutes.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:64"
+			]
+		},
+		"Set up Complete Backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:7"
+			]
+		},
+		"Settings": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:91"
+			]
+		},
+		"Settings not taken over": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:65"
+			]
+		},
+		"Settings that will not be taken over: %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:152"
+			]
+		},
+		"Setup": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:15"
+			]
+		},
+		"SFTP": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:66"
+			]
+		},
+		"Share name": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:165"
+			]
+		},
+		"Should this server continue the backup?": {
+			"plural": false,
+			"fundstellen": [
+				"src/fuehrung.ts:31"
+			]
+		},
+		"Show more": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:121"
+			]
+		},
+		"Show the key again": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:76"
+			]
+		},
+		"Shows what would happen, without changing anything:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:138"
+			]
+		},
+		"Sign in with": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:130"
+			]
+		},
+		"Sign out all devices and apps": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:79"
+			]
+		},
+		"Single files cannot be restored while server-side encryption is enabled.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:83"
+			]
+		},
+		"Size": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:48",
+				"src/teile/Laufkarte.vue:29",
+				"src/teile/Vorschaukarte.vue:57"
+			]
+		},
+		"Some files or data could not be read. Everything else is backed up.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:122"
+			]
+		},
+		"Someone or something has put back an older version of the file kopf.json. In it, a replaced recovery key or an old password is valid again. If you did not restore the storage yourself, check who has access to it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:85"
+			]
+		},
+		"Something changed in the meantime. Check the customer account once more before you confirm.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:49"
+			]
+		},
+		"Something went wrong at Nexthosting. Try again later.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:58"
+			]
+		},
+		"Something went wrong in the browser. Reload the page and try again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/api.ts:53"
+			]
+		},
+		"Space used": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:63",
+				"src/seiten/Speicher.vue:70"
+			]
+		},
+		"Start again here": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:160"
+			]
+		},
+		"Start again in this storage?": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:157"
+			]
+		},
+		"Start at": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:14"
+			]
+		},
+		"Started {when}. It continues in the background, even if you close this page.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:84"
+			]
+		},
+		"Starts in the home folder of the user. With a slash at the beginning it is an absolute path.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:137",
+				"lib/Ziel/Zielarten.php:156"
+			]
+		},
+		"Still there, but the storage does not list it: backup %1$s from %2$s. It is still expected.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:209"
+			]
+		},
+		"Stop": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:17",
+				"src/teile/Laufkarte.vue:91",
+				"src/teile/StandInhalt.vue:79"
+			]
+		},
+		"Stop the backup?": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:91"
+			]
+		},
+		"Stop the restore?": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:91"
+			]
+		},
+		"Stopping…": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:75"
+			]
+		},
+		"Storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:90",
+				"src/seiten/Einrichtung.vue:112",
+				"src/seiten/Speicher.vue:28",
+				"src/seiten/Uebersicht.vue:83"
+			]
+		},
+		"Storage from Nexthosting": {
+			"plural": false,
+			"fundstellen": [
+				"src/lager.ts:176",
+				"src/seiten/Einrichtung.vue:121",
+				"src/teile/Speicherwahl.vue:13"
+			]
+		},
+		"Storage is in my own network": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:188"
+			]
+		},
+		"Storage: {name}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:133"
+			]
+		},
+		"Swapping files": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:125"
+			]
+		},
+		"Swapping the database": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:126"
+			]
+		},
+		"Table \"%1$s\": an index or counter could not be recreated (%2$s).": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:80"
+			]
+		},
+		"Take over the backups in the connected storage folder, for example after moving to a new server": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Uebernehmen.php:36"
+			]
+		},
+		"Test and use this storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:71"
+			]
+		},
+		"Test mode: connections go to {address} instead of nexthosting.net.": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:20"
+			]
+		},
+		"Test now": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:109"
+			]
+		},
+		"Test the connection": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:96"
+			]
+		},
+		"Testing the storage…": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:109",
+				"src/teile/Speicherformular.vue:71"
+			]
+		},
+		"The access key is no longer valid. Renew it to continue with backups.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:167"
+			]
+		},
+		"The access key was renewed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:53"
+			]
+		},
+		"The account does not exist on this Nextcloud. Choose where to put the files instead.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:93"
+			]
+		},
+		"The background jobs of Nextcloud are not running at the moment. Backups need them. Set up a cron job on the server that runs every 5 minutes.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:70"
+			]
+		},
+		"The background jobs of Nextcloud have never run. Backups need them.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:63"
+			]
+		},
+		"The background jobs of Nextcloud last ran {duration} ago. Backups need them.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:62"
+			]
+		},
+		"The backup comes from another type of database and is converted.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:51"
+			]
+		},
+		"The backup contains an invalid file name.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:54"
+			]
+		},
+		"The backup folder does not exist. Is the drive connected?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/OrdnerZiel.php:163"
+			]
+		},
+		"The backup is from Nextcloud {old}, this server runs {new}. The database is updated at the end.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:48"
+			]
+		},
+		"The backup is not complete. The overview lists what could not be read.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Sichern.php:50"
+			]
+		},
+		"The backup is paused": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:64"
+			]
+		},
+		"The backup is restored.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:198"
+			]
+		},
+		"The backup is saved. Checking it and removing old ones": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:83"
+			]
+		},
+		"The backup starts within the next 5 minutes": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:67"
+			]
+		},
+		"The backup was made by a newer version of this app.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:92"
+			]
+		},
+		"The backup was made with a newer version of this app (%1$s). Update the app first.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:46"
+			]
+		},
+		"The backups in the storage are kept. To open them again you need the recovery key or the backup password.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:308"
+			]
+		},
+		"The backups in this storage folder are made by another Nextcloud, so this server makes none.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:94"
+			]
+		},
+		"The certificate of the server has expired.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:33"
+			]
+		},
+		"The check of the storage found errors: %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Sichern.php:56"
+			]
+		},
+		"The clock of this server is wrong.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/S3Ziel.php:215"
+			]
+		},
+		"The connection to Nexthosting has ended.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:80",
+				"lib/Oberflaeche/Lage.php:202"
+			]
+		},
+		"The connection to the server was interrupted.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:42",
+				"lib/Ziel/SftpZiel.php:371",
+				"lib/Ziel/SmbZiel.php:40"
+			]
+		},
+		"The connection to the storage is not encrypted. Others on the way can read the user name and password.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/ZielFabrik.php:132"
+			]
+		},
+		"The connection was ended in the customer area at Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:76"
+			]
+		},
+		"The connection was started by another administrator. Confirm only if you know about it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:68"
+			]
+		},
+		"The connection was started in another browser or on another device. Confirm only if you or a colleague started it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:67"
+			]
+		},
+		"The credentials are correct but do not allow this action.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:98",
+				"lib/Ziel/Fehlertexte.php:27"
+			]
+		},
+		"The current state is kept on this server as a safety copy, so that you can undo the restore.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:46"
+			]
+		},
+		"The daily backup is switched off.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:77"
+			]
+		},
+		"The data directory is missing or cannot be written.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:51"
+			]
+		},
+		"The data directory is missing or empty. Is the disk mounted?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:81"
+			]
+		},
+		"The database could not be backed up. Shares, calendars, contacts and accounts are missing.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:35"
+			]
+		},
+		"The database could not be read at one single point in time. Entries made during the backup can be missing in places.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:41"
+			]
+		},
+		"The database could not be read. Details are in the Nextcloud log.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:80"
+			]
+		},
+		"The database in the backup is damaged or invalid.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:63"
+			]
+		},
+		"The database in this backup was not read at a single point in time. Single entries may not match each other.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:137"
+			]
+		},
+		"The database is in use by another process. Try again in a moment.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:64"
+			]
+		},
+		"The database types differ, and \"%1$s\" cannot be transferred. Use the same type of database as in the backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:59"
+			]
+		},
+		"The database user is missing permissions that the backup needs.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:78"
+			]
+		},
+		"The database user is missing permissions to create tables or schemas.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:60"
+			]
+		},
+		"The database was backed up separately, not as a file.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:51"
+			]
+		},
+		"The database was changed by an update during the backup. The backup tries again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:79"
+			]
+		},
+		"The existing backup is open. Is this a new, empty Nextcloud that should be filled from it?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:49"
+			]
+		},
+		"The figures are already up to date.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:270"
+			]
+		},
+		"The file at the storage is shorter than expected.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Teilstueck.php:43"
+			]
+		},
+		"The file config.php cannot be written.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:48"
+			]
+		},
+		"The file is larger than allowed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:41",
+				"lib/Ziel/OrdnerZiel.php:34",
+				"lib/Ziel/SftpZiel.php:75",
+				"lib/Ziel/SmbZiel.php:36"
+			]
+		},
+		"The file list of the server is incomplete.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/S3Ziel.php:113",
+				"lib/Ziel/S3Ziel.php:132",
+				"lib/Ziel/SmbZiel.php:130"
+			]
+		},
+		"The file or folder does not exist at the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Fehlertexte.php:30"
+			]
+		},
+		"The files from the time after the restore are still in this folder on the server. Delete it when nobody needs them any more:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:91"
+			]
+		},
+		"The files from this time are kept in a folder on the server.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:259"
+			]
+		},
+		"The files of the undone restore are still in %1$s. Delete the folder when you no longer need it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:219"
+			]
+		},
+		"The files of this account are not in the data directory. Restore into a new folder instead.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:94"
+			]
+		},
+		"The first backup to this storage takes the longest. After that, only changes are uploaded.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:153"
+			]
+		},
+		"The home folder of this user is outside the data directory.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:55"
+			]
+		},
+		"The host key of the server has changed. Someone may be intercepting the connection. Check the server before you confirm the new key.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/SftpZiel.php:299"
+			]
+		},
+		"The host key of the server has not been confirmed yet.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/SftpZiel.php:259"
+			]
+		},
+		"The key does not match this backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:91"
+			]
+		},
+		"The key file in the storage is damaged and could not be replaced yet. The next backup tries again. Until then the backup can only be opened from this server.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:107"
+			]
+		},
+		"The key file in the storage was missing or damaged. It was written again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:53"
+			]
+		},
+		"The key is correct. Loading the list of backups. This can take a few minutes for large backups…": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:32"
+			]
+		},
+		"The last backup is not complete.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:122"
+			]
+		},
+		"The last backup, {when}, failed because the storage was locked.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:74"
+			]
+		},
+		"The last backup, {when}, failed: {reason}": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:78"
+			]
+		},
+		"The last restore was undone. This Nextcloud is in the state it was in before.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:89"
+			]
+		},
+		"The list of the backed up data is still being loaded from the storage. Try again in a moment.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:88"
+			]
+		},
+		"The lock file in the storage could not be replaced. It expires by itself and does not stop the next backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:106"
+			]
+		},
+		"The log of the restore cannot be read or written.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:55"
+			]
+		},
+		"The names are in this file on the server:": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:62"
+			]
+		},
+		"The newest backup is older than two days. If newer ones should exist, check first who has access to the storage: whoever controls it can remove backups without a trace.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:103"
+			]
+		},
+		"The next backup reads all files again and replaces what it can. Older backups may stay damaged in places.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:103"
+			]
+		},
+		"The old key stops working at once. Save the new one right away: no backups are made until you have confirmed it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:113"
+			]
+		},
+		"The password is too short.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:92"
+			]
+		},
+		"The password that was set for this backup, not the one of your account.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:19"
+			]
+		},
+		"The previous Nextcloud is back.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:189",
+				"lib/Command/Wiederherstellen.php:217",
+				"lib/Command/Wiederherstellen.php:284"
+			]
+		},
+		"The previous state is kept as a safety copy. As long as the upgrade does not succeed, the commands of this app are not available. Then bring the previous state back with:": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:202"
+			]
+		},
+		"The previous state is kept as a safety copy. Undo with --zurueck, delete the copy with --aufraeumen.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:206"
+			]
+		},
+		"The private key cannot be read. Check the key and its passphrase.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/SftpZiel.php:313"
+			]
+		},
+		"The provider has locked the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:100",
+				"lib/Ziel/Fehlertexte.php:29"
+			]
+		},
+		"The provider has locked the storage. No backups are made until it is unlocked.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Notifier.php:65"
+			]
+		},
+		"The recovery key has not been confirmed yet. No backups are made until then.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:91"
+			]
+		},
+		"The recovery key has not been confirmed yet. The first backup starts after that.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:74"
+			]
+		},
+		"The request was incomplete. Reload the page and try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:95"
+			]
+		},
+		"The restore cannot start yet:": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:23"
+			]
+		},
+		"The restore continues within the next 5 minutes": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:202"
+			]
+		},
+		"The restore failed. Details are in the Nextcloud log.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:66"
+			]
+		},
+		"The restore is paused": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:64"
+			]
+		},
+		"The restore is undone within the next 5 minutes": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:203"
+			]
+		},
+		"The restore of files, {when}, failed: {reason}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holergebnis.vue:39"
+			]
+		},
+		"The restore starts within the next 5 minutes": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:205",
+				"src/teile/Laufkarte.vue:67"
+			]
+		},
+		"The restore stopped while swapping. To continue it, run the first command. To bring back the previous Nextcloud, run the second one.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:287"
+			]
+		},
+		"The restore was interrupted.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:38"
+			]
+		},
+		"The restored table \"%1$s\" does not match the backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:62"
+			]
+		},
+		"The safety copy is deleted within the next 5 minutes": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:204"
+			]
+		},
+		"The safety copy is deleted.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:229"
+			]
+		},
+		"The safety copy of the last restore still exists. Undo that restore or delete its safety copy first.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:38"
+			]
+		},
+		"The schedule is paused here as long as another server makes the backups. Password and recovery key can only be changed there.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:16"
+			]
+		},
+		"The selected backup no longer exists at Nexthosting. Connect again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:35"
+			]
+		},
+		"The server %1$s has made the backups in this storage folder so far.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:41"
+			]
+		},
+		"The server %1$s makes the backups in this storage folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:36"
+			]
+		},
+		"The server address is not valid.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/HttpVerbindung.php:115",
+				"lib/Ziel/S3Ziel.php:40",
+				"lib/Ziel/Serveradresse.php:90",
+				"lib/Ziel/WebdavZiel.php:31"
+			]
+		},
+		"The server did not answer in time.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:40",
+				"lib/Ziel/SftpZiel.php:369",
+				"lib/Ziel/Smbclient.php:165"
+			]
+		},
+		"The server did not store the file completely.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/OrdnerZiel.php:123",
+				"lib/Ziel/SmbZiel.php:86"
+			]
+		},
+		"The server does not accept files of this size.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/WebdavZiel.php:237"
+			]
+		},
+		"The server does not accept the connection.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:39",
+				"lib/Ziel/SftpZiel.php:370",
+				"lib/Ziel/SmbZiel.php:158"
+			]
+		},
+		"The server does not offer an encrypted connection (FTPS).": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/FtpZiel.php:351"
+			]
+		},
+		"The server does not sign the connection, so others in the network could change the data unnoticed. Often the server has accepted the sign-in only as a guest: Check user name and password. Otherwise turn on SMB signing on the server.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Smbclient.php:74"
+			]
+		},
+		"The server does not state the size of the file.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/FtpZiel.php:69",
+				"lib/Ziel/Teilstueck.php:67"
+			]
+		},
+		"The server expects the region “%1$s”.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/S3Ziel.php:200"
+			]
+		},
+		"The server name could not be resolved.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/CurlFehler.php:38",
+				"lib/Ziel/HttpVerbindung.php:76",
+				"lib/Ziel/HttpVerbindung.php:87",
+				"lib/Ziel/Serveradresse.php:95"
+			]
+		},
+		"The server redirects to another address (%1$s). Enter the final address.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/HttpVerbindung.php:98"
+			]
+		},
+		"The server redirects to another address. Enter the final address.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/HttpVerbindung.php:99"
+			]
+		},
+		"The server rejects the user name, password or key.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/SftpZiel.php:277"
+			]
+		},
+		"The server sent an answer that cannot be read.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/S3Ziel.php:107",
+				"lib/Ziel/Smbclient.php:191",
+				"lib/Ziel/WebdavZiel.php:226"
+			]
+		},
+		"The server shows a different key than before. Continue only if your provider confirms the change.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:36"
+			]
+		},
+		"The server shows no valid host key.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/SftpZiel.php:295"
+			]
+		},
+		"The setting \"%1$s\" is fixed on this server by another file or an environment variable and differs from the backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:50"
+			]
+		},
+		"The settings in the backup cannot be read.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:49"
+			]
+		},
+		"The settings of this Nextcloud (config.php) could not be read and are missing.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:34"
+			]
+		},
+		"The storage area of this Nextcloud was deleted at Nexthosting. Connect again to create a new one.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:165"
+			]
+		},
+		"The storage area or the access key for this backup no longer exists at Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:79"
+			]
+		},
+		"The storage at Nexthosting is not responding at the moment. Try again shortly.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:36"
+			]
+		},
+		"The storage belongs to the customer account %1$s. If you do not know this account, end the connection in the settings of the app.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:50"
+			]
+		},
+		"The storage can be used again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:75"
+			]
+		},
+		"The storage can be used again. The next backup runs by itself.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:75"
+			]
+		},
+		"The storage cannot be reached.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:96",
+				"lib/Ziel/Fehlertexte.php:25"
+			]
+		},
+		"The storage contract ends on %1$s. Choose another storage before then.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:153"
+			]
+		},
+		"The storage contract has ended and the storage is locked. No backups are made there. Your existing backups are kept until %1$s and are then deleted for good. If you resume the storage before then, backups continue with all your data.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:141"
+			]
+		},
+		"The storage contract has ended. No backups are made any more. Choose another storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:143"
+			]
+		},
+		"The storage did not pass the test.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:100"
+			]
+		},
+		"The storage did not pass the test. Nothing was changed.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:60"
+			]
+		},
+		"The storage does not allow deleting at the moment, for example because its trash is full. The backup is complete. Old backups will be removed later.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:105"
+			]
+		},
+		"The storage folder does not exist.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:101"
+			]
+		},
+		"The storage from Nexthosting is ready, but you have not confirmed it yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:88"
+			]
+		},
+		"The storage is almost full: {used} of {total} used.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:131"
+			]
+		},
+		"The storage is connected and empty": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/SpeicherErkennen.vue:13"
+			]
+		},
+		"The storage is currently refusing further requests. Try again later.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:65",
+				"lib/Ziel/Fehlertexte.php:31"
+			]
+		},
+		"The storage is full.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:99",
+				"lib/Ziel/Fehlertexte.php:28"
+			]
+		},
+		"The storage is locked. No backups are made until it is unlocked.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Uebersicht.php:146"
+			]
+		},
+		"The storage limits the number of requests. The backup will be continued later.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:102"
+			]
+		},
+		"The storage rejects the credentials.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:97",
+				"lib/Ziel/Fehlertexte.php:26"
+			]
+		},
+		"The storage reports an error.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Fehlertexte.php:33"
+			]
+		},
+		"The storage reports an internal error.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:103"
+			]
+		},
+		"The storage returned something other than what was stored.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:97"
+			]
+		},
+		"The storage settings are incomplete or wrong.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:104"
+			]
+		},
+		"The storage was tested and saved.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:30"
+			]
+		},
+		"The storage works.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:100"
+			]
+		},
+		"The stored credentials can no longer be read on this server. Connect again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:50"
+			]
+		},
+		"The stored credentials cannot be read. Enter them again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/ZielFabrik.php:63"
+			]
+		},
+		"The system folder “lost+found” of the drive was left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:52"
+			]
+		},
+		"The table of contents in the storage was incomplete. It was written again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:54"
+			]
+		},
+		"The task was terminated several times without making progress. Check the memory and time limits of PHP.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:85"
+			]
+		},
+		"The test writes, reads and deletes small files. With slow storage this can take a minute.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:75"
+			]
+		},
+		"The web server must be allowed to read everything in Nextcloud. Correct the file permissions, then back up again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:69"
+			]
+		},
+		"The working folder of this app was left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:47"
+			]
+		},
+		"Themes": {
+			"plural": false,
+			"fundstellen": [
+				"src/pfade.ts:38"
+			]
+		},
+		"There are more. Search for a longer part of the name.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:278"
+			]
+		},
+		"There is a newer backup: %1$s of %2$s (%3$s)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:122"
+			]
+		},
+		"There is already a backup here": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:7"
+			]
+		},
+		"There is already a backup in this storage. You can open it in the next step with its recovery key.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:31"
+			]
+		},
+		"There is no active storage in your customer account yet. Continue at Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:32"
+			]
+		},
+		"There is no backup to forget.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:216"
+			]
+		},
+		"There is no backup to restore from yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:111"
+			]
+		},
+		"There is no backup with this ID in the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:87",
+				"lib/Rueckholung/Ganz/GanzText.php:40"
+			]
+		},
+		"There is no complete backup yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:153"
+			]
+		},
+		"There is no folder at this address. Check the WebDAV address.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/WebdavZiel.php:161"
+			]
+		},
+		"There is no matching connection attempt on this Nextcloud. Start again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:44"
+			]
+		},
+		"There is no restore to continue or undo.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:36"
+			]
+		},
+		"There is no share with this name on the server.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/SmbZiel.php:152"
+			]
+		},
+		"There is not enough free space in the data directory, or it is not writable.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:82"
+			]
+		},
+		"There is not enough free space. The current data stays next to the restored data until you delete it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:47"
+			]
+		},
+		"These backups were made by another Nextcloud, or by this one before it moved to this server.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:38"
+			]
+		},
+		"These groups do not match the key. Check that you are using the newest key and the right groups.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:65"
+			]
+		},
+		"These settings protect your backups less than before. Saving asks for your password, and all administrators are notified.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:44"
+			]
+		},
+		"These settings would protect your backups less than the current ones. Reload the page and save again with your password.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Oberflaeche/Antworter.php:91"
+			]
+		},
+		"This address cannot be used as storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Serveradresse.php:99"
+			]
+		},
+		"This address is in your own network. Turn on “Storage is in my own network” if that is intended.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/HttpVerbindung.php:78",
+				"lib/Ziel/Serveradresse.php:102"
+			]
+		},
+		"This address is not a WebDAV address.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/WebdavZiel.php:239"
+			]
+		},
+		"This address is not encrypted. Use https:// or allow a connection without encryption.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:202"
+			]
+		},
+		"This backup cannot be used for a full restore because its contents are not as expected.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:41"
+			]
+		},
+		"This backup does not contain the database.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:42"
+			]
+		},
+		"This backup has gaps. Some files are missing in it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:140"
+			]
+		},
+		"This backup is damaged. Choose an undamaged one if there is one.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:31"
+			]
+		},
+		"This backup is not complete.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:37"
+			]
+		},
+		"This backup is not complete. What is missing in it will also be missing after the restore.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:38"
+			]
+		},
+		"This backup is not kept. What was already uploaded is used again next time. Earlier backups are not affected.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:90"
+			]
+		},
+		"This backup no longer exists. Choose another one.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Sicherungen.vue:16"
+			]
+		},
+		"This can take up to 5 minutes.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Laufkarte.vue:74"
+			]
+		},
+		"This connection attempt is no longer valid. Start again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:29"
+			]
+		},
+		"This connection attempt was already used, but the credentials did not arrive here. Connect again. You can remove the leftover entry in the customer area.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:31"
+			]
+		},
+		"This connection has ended. Connect again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:39"
+			]
+		},
+		"This counts everything in the storage, not only backups.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:219"
+			]
+		},
+		"This folder belongs to Nextcloud. Choose one outside the data and program folders, best on another drive.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Ordnerpruefung.php:50"
+			]
+		},
+		"This folder cannot be used as storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Ordnerpruefung.php:40",
+				"lib/Ziel/Ordnerpruefung.php:44"
+			]
+		},
+		"This folder does not exist, or Nextcloud may not open it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Ordnerpruefung.php:37"
+			]
+		},
+		"This folder is empty.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/StandInhalt.vue:117"
+			]
+		},
+		"This folder is on the same drive as your Nextcloud. If the drive fails, the backup is lost too.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/ZielFabrik.php:127"
+			]
+		},
+		"This folder name is not allowed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:143"
+			]
+		},
+		"This is not a valid bucket name.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:150"
+			]
+		},
+		"This is not a valid host key.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:168"
+			]
+		},
+		"This is not the newest backup. The newest one is from {date} ({duration} ago).": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:13"
+			]
+		},
+		"This is only possible as an administrator and with the correct password.": {
+			"plural": false,
+			"fundstellen": [
+				"src/api.ts:65"
+			]
+		},
+		"This is the newest backup in the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:121"
+			]
+		},
+		"This is the newest backup that this server can find. Do you remember a newer one? Then do not restore yet and first check who has access to the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:16"
+			]
+		},
+		"This key does not open the backup. Compare it group by group.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:26"
+			]
+		},
+		"This Nextcloud forgets the storage, the keys and the history. No more backups are made.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:305"
+			]
+		},
+		"This Nextcloud goes back to": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:8"
+			]
+		},
+		"This Nextcloud is not being backed up. You can still open all backups and restore from them.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:46"
+			]
+		},
+		"This Nextcloud is not connected to Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:45"
+			]
+		},
+		"This Nextcloud keeps its files in object storage as primary storage. This version cannot back that up.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:75"
+			]
+		},
+		"This Nextcloud now counts as a new server and makes no backups yet. If it should continue the backups in the same storage folder, take over the folder on the settings page or with \"occ komplettsicherung:uebernehmen\".": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:89"
+			]
+		},
+		"This Nextcloud returns to the state before the restore. Changes made since then are no longer there.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:259"
+			]
+		},
+		"This Nextcloud was restored": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:57"
+			]
+		},
+		"This Nextcloud was restored. The state before that still takes up space.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:137"
+			]
+		},
+		"This page keeps trying.": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:26"
+			]
+		},
+		"This password does not open the backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:19"
+			]
+		},
+		"This path belongs to no user. Restore it into a folder of a user with --nutzer.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:53"
+			]
+		},
+		"This removes the keys and the storage credentials of the backups from this server. Without the recovery key nobody can open the backups after that. Add --bestaetigen to continue.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Entfernen.php:54"
+			]
+		},
+		"This server already makes the backups in this storage folder.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Uebernehmen.php:49"
+			]
+		},
+		"This server is more than one major version newer than the backup (%1$s). Install a closer version, restore, then update.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:45"
+			]
+		},
+		"This server lacks the program “smbclient”. Install the package “smbclient” or choose another kind of storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Smbclient.php:136"
+			]
+		},
+		"This server now makes the backups in this storage folder. The next backup reads all files once.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Uebernehmen.php:58"
+			]
+		},
+		"This server only reads the backup": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:111"
+			]
+		},
+		"This server runs an older Nextcloud than the backup (%1$s). Install at least that version first.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:44"
+			]
+		},
+		"This server uses a different type of database than the backup. The data is converted and verified.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:149"
+			]
+		},
+		"This storage does not tell how much space is used.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:209"
+			]
+		},
+		"This storage is empty. Your backups so far stay in the old storage, but new ones go to the new one, starting with a complete backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:158"
+			]
+		},
+		"This type of database is not supported.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:77",
+				"lib/Rueckholung/Ganz/GanzText.php:57"
+			]
+		},
+		"This user does not exist here.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:54"
+			]
+		},
+		"This value contains characters that are not allowed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Eingabepruefung.php:93",
+				"lib/Ziel/Eingabepruefung.php:125",
+				"lib/Ziel/Eingabepruefung.php:154",
+				"lib/Ziel/Eingabepruefung.php:207"
+			]
+		},
+		"Time": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:48"
+			]
+		},
+		"Time zone: {zone}": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Zeitplan.vue:16"
+			]
+		},
+		"To continue, add: %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:223",
+				"lib/Command/Pruefen.php:257",
+				"lib/Command/Uebernehmen.php:54"
+			]
+		},
+		"To restore it anyway, add --trotz-schaden.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:88",
+				"lib/Command/Wiederherstellen.php:239"
+			]
+		},
+		"To restore on a new server: install Nextcloud and the app “Complete Backup”, connect the same storage and enter this key.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:135"
+			]
+		},
+		"To see all backups with their IDs, run: occ %1$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Holen.php:63",
+				"lib/Command/Wiederherstellen.php:85"
+			]
+		},
+		"today at {time}": {
+			"plural": false,
+			"fundstellen": [
+				"src/format.ts:63"
+			]
+		},
+		"Together with --fehlende-vergessen or --unlesbares-freigeben: really do it, with the value that the command shows without this option.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:67"
+			]
+		},
+		"tomorrow at {time}": {
+			"plural": false,
+			"fundstellen": [
+				"src/format.ts:65"
+			]
+		},
+		"Too many attempts. Wait a few minutes and try again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:26",
+				"src/api.ts:68"
+			]
+		},
+		"Too much time passed after you agreed. Open the page at Nexthosting once more and agree again.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:30"
+			]
+		},
+		"Trial restore: %1$s files fetched, %2$s compared with the original, %3$s errors": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Pruefen.php:130"
+			]
+		},
+		"Try again": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:12",
+				"src/seiten/Sicherungen.vue:25",
+				"src/teile/NexthostingSchritt.vue:62",
+				"src/teile/SpeicherErkennen.vue:29"
+			]
+		},
+		"Try an older backup.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Fehlertext.php:57",
+				"src/hinweise.ts:56"
+			]
+		},
+		"Turn on": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:142"
+			]
+		},
+		"Turn this off if the provider expects the bucket name in front of the server address.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:106"
+			]
+		},
+		"Turning on maintenance mode": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:119"
+			]
+		},
+		"Type {word} to confirm": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:88"
+			]
+		},
+		"Undo": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:49"
+			]
+		},
+		"Undo a restore and bring back the previous Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:57"
+			]
+		},
+		"Undo the restore": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:84",
+				"src/seiten/Rueckholung.vue:260"
+			]
+		},
+		"Undo the restore or delete the safety copy.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:137"
+			]
+		},
+		"Undo the restore?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Rueckholung.vue:258"
+			]
+		},
+		"Unfinished uploads were left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:48"
+			]
+		},
+		"Unknown kind of storage.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/ZielFabrik.php:230",
+				"lib/Ziel/Zielarten.php:85"
+			]
+		},
+		"Unreadable": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:52"
+			]
+		},
+		"Until {date}, nothing is removed from the storage. If it has a trash bin or keeps old versions, bring the damaged files back from there. After that, data that can no longer be found is removed.": {
+			"plural": false,
+			"fundstellen": [
+				"src/probleme.ts:109"
+			]
+		},
+		"Until the new storage has passed the test, backups continue to go to the current one.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:22"
+			]
+		},
+		"Update the figures": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:90"
+			]
+		},
+		"Updated": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:267"
+			]
+		},
+		"Use --alle-abmelden to remove them.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:135"
+			]
+		},
+		"Use another storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:127"
+			]
+		},
+		"Use this storage?": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:19"
+			]
+		},
+		"User name": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:116",
+				"lib/Ziel/Zielarten.php:129",
+				"lib/Ziel/Zielarten.php:154",
+				"lib/Ziel/Zielarten.php:167"
+			]
+		},
+		"User name and password can then be read on the way to the server. The backup itself stays encrypted.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:196"
+			]
+		},
+		"Wait a moment before the next attempt.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:43"
+			]
+		},
+		"Waiting for a running backup to finish": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Rueckholung/Ganz/GanzText.php:118"
+			]
+		},
+		"WebDAV address": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:115"
+			]
+		},
+		"WebDAV or another Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:65"
+			]
+		},
+		"What do you want to do?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:125"
+			]
+		},
+		"What happens": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:42"
+			]
+		},
+		"When it is full, no new backups can be made. Get more storage or keep fewer backups.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Notifier.php:58",
+				"lib/Notification/Notifier.php:61"
+			]
+		},
+		"When should backups run?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:125"
+			]
+		},
+		"Where should the backups go?": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Einrichtung.vue:123"
+			]
+		},
+		"Where to?": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:21"
+			]
+		},
+		"Windows share (SMB)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielarten.php:67"
+			]
+		},
+		"With this key you can open your backup on any server, even if this one is gone. Without it, nobody can open the backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Schluesselschritt.vue:12"
+			]
+		},
+		"Without the key or password nobody can open it. To start a new backup instead, use an empty folder or another storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/BestehendeSicherung.vue:43"
+			]
+		},
+		"Working": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:85",
+				"src/seiten/Rueckholung.vue:23"
+			]
+		},
+		"Working files of the Nextcloud updater were left out.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:44"
+			]
+		},
+		"Write a file": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Ziel/Zielpruefung.php:42"
+			]
+		},
+		"Writes, reads and deletes a few small files in the storage.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:97"
+			]
+		},
+		"Yes": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:55"
+			]
+		},
+		"Yes, continue the backup here": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:40"
+			]
+		},
+		"Yes, go back to {date}. Changes made after that are lost.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:85"
+			]
+		},
+		"Yes, replace the current files": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Holdialog.vue:47"
+			]
+		},
+		"Yes, use this damaged backup. What cannot be read will be missing after the restore.": {
+			"plural": false,
+			"fundstellen": [
+				"src/hinweise.ts:126"
+			]
+		},
+		"Yes, use this storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:40"
+			]
+		},
+		"yesterday at {time}": {
+			"plural": false,
+			"fundstellen": [
+				"src/format.ts:64"
+			]
+		},
+		"You can also restore right away. The backup you choose is checked before anything is changed.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Liste.php:62"
+			]
+		},
+		"You can switch between your own storage and Nexthosting at any time. Backups in the old storage are kept.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:120"
+			]
+		},
+		"You can use another storage at any time. The backups at Nexthosting are not moved there.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:119"
+			]
+		},
+		"You get a new recovery key. Keep the old one as long as you keep the old backups.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherformular.vue:159"
+			]
+		},
+		"You may have to sign in again, with an account and password from the backup.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Vorschaukarte.vue:53"
+			]
+		},
+		"You saved and confirmed it. For security reasons it cannot be shown again. If you have lost it, create a new one. The old one then no longer works.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Optionen.vue:56"
+			]
+		},
+		"You started connecting {when}. If the storage is not paid or ready yet, come back later. This Nextcloud remembers where you were.": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/NexthostingSchritt.vue:52"
+			]
+		},
+		"Your contract with Nexthosting continues. You can cancel it in the customer area.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:315"
+			]
+		},
+		"Your contract with Nexthosting has ended.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:312"
+			]
+		},
+		"Your contract with Nexthosting has ended. The backups there are deleted on {date} if you do not resume the storage. After resuming it, you would have to connect again and need the recovery key or the backup password.": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Speicher.vue:310"
+			]
+		},
+		"Your first backup is on its way": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:142"
+			]
+		},
+		"Your last backup is getting old": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:144"
+			]
+		},
+		"Your Nextcloud is backed up": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:139"
+			]
+		},
+		"Your Nextcloud is backed up, but not completely": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:141"
+			]
+		},
+		"Your Nextcloud is backed up, but there is a problem": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:140"
+			]
+		},
+		"Your Nextcloud is not backed up at the moment": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:145"
+			]
+		},
+		"Your Nextcloud is not backed up yet": {
+			"plural": false,
+			"fundstellen": [
+				"src/seiten/Uebersicht.vue:142"
+			]
+		},
+		"Your Nextcloud is unchanged and running. Continue with --fortsetzen or discard with --zurueck.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Command/Wiederherstellen.php:281"
+			]
+		},
+		"Your own storage": {
+			"plural": false,
+			"fundstellen": [
+				"src/teile/Speicherwahl.vue:29"
+			]
+		},
+		"Your session has expired. Reload the page and sign in again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/api.ts:62"
+			]
+		},
+		"Your storage at Nexthosting is locked. Check whether an invoice is unpaid.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:33"
+			]
+		},
+		"Your storage has reached the maximum number of areas. Delete an old one in the customer area, then continue at Nexthosting.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Nexthosting/Fehlertexte.php:34"
+			]
+		}
+	}
+}
