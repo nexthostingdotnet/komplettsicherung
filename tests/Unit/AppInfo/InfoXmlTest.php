@@ -8,6 +8,9 @@ declare(strict_types=1);
 namespace OCA\Komplettsicherung\Tests\Unit\AppInfo;
 
 use OCA\Komplettsicherung\AppInfo\Application;
+use OCA\Komplettsicherung\Migration\HintergrundJobsEntfernen;
+use OCP\BackgroundJob\IJobList;
+use OCP\Migration\IOutput;
 use PHPUnit\Framework\TestCase;
 
 class InfoXmlTest extends TestCase {
@@ -42,5 +45,19 @@ class InfoXmlTest extends TestCase {
 
 	public function testOhneLizenzpaket(): void {
 		$this->assertDirectoryDoesNotExist(__DIR__ . '/../../../lib/Lizenz');
+	}
+
+	/** Ein neuer Auftrag in info.xml muss beim Entfernen der App auch verschwinden */
+	public function testEntfernenNimmtAlleAuftraegeHeraus(): void {
+		$this->assertSame([HintergrundJobsEntfernen::class], array_map(strval(...), iterator_to_array($this->info->{'repair-steps'}->uninstall->step, false)));
+		$jobs = array_map(strval(...), iterator_to_array($this->info->{'background-jobs'}->job, false));
+		$this->assertNotSame([], $jobs);
+		$entfernt = [];
+		$liste = $this->createMock(IJobList::class);
+		$liste->method('remove')->willReturnCallback(function (string $klasse) use (&$entfernt): void {
+			$entfernt[] = $klasse;
+		});
+		(new HintergrundJobsEntfernen($liste))->run($this->createMock(IOutput::class));
+		$this->assertSame([], array_diff($jobs, $entfernt));
 	}
 }

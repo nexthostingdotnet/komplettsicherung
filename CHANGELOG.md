@@ -1,51 +1,16 @@
 # Changelog
 
-## 0.1.0 – unreleased
+## 0.1.0 – 2026-12-30
 
-- Skeleton: admin section, settings page, build and test setup.
-- Encrypted, deduplicated backup store with emergency key and optional password.
-- Resumable backups of the data directory, app folders, themes and configuration, daily at a fixed time.
-- Setting the server clock back during a backup neither extends time limits nor skips the check of who owns the storage folder.
-- Retention rules, append-only mode and regular checks of the stored data.
-- Storage space is reclaimed: data that is no longer needed is repacked in small steps, and deletions are spread over several days.
-- One server per storage folder: another server can read and restore there and makes backups only after taking over the folder. The confirmation applies only to the server that was shown.
-- A Nextcloud that is restored in place keeps making backups in its storage folder. The first backup afterwards, and after undoing a restore, rebuilds what is known about the storage.
-- Backups that have lost data in the storage are marked and never replace an intact one. Restoring a whole Nextcloud from one needs an explicit confirmation.
-- Before old data is deleted, its replacement is read again, at most one day earlier, also when deletions are spread over several days. If it is damaged, the old copy is used again.
-- Damage is recorded the moment it is found, also when the check is interrupted, and nothing is deleted until it is clear which backups are affected.
-- If a previous backup turns out to be damaged while a new one is running, everything is read again instead of failing.
-- What is known about damaged data is kept in the storage folder, encrypted. It survives rebuilding the index and is passed on to another server that takes over. If that information is missing, the new server reads all data once.
-- When the storage is full, expired backups and data that is no longer needed are removed first, then the backup is tried again. If repacking has just used up the last space, it is undone, so that it never keeps a backup from running.
-- A full storage frees itself up again within about two weeks if there is enough space after cleaning up. Data that is no longer needed is then repacked more thoroughly, and a small part of the storage is kept free for that.
-- If repacking was undone on a full storage and one of the old files is lost afterwards, the data is taken from the new file. A file is never removed while a backup is missing data that only this file still holds.
-- If a lost file comes back to the storage and its replacement is lost later, the app finds the data in the file that came back.
-- A new server that takes over a full storage without index files now really reads everything before it removes anything.
-- A backup no longer fails when the storage refuses the files that keep a little space free. They are removed again when the storage folder becomes small.
-- The waiting time for data that can no longer be read also ends if backups run only every five or six days.
-- Small storage folders are divided into smaller files.
-- While fewer than three backups are intact, no backup is removed. The same applies after taking over a storage folder until all backups in it have been checked.
-- `occ komplettsicherung:pruefen` refuses to start while a backup is running, and `--fehlende-vergessen` confirms that backups have disappeared from the storage on purpose. It asks the storage for each one, names them and needs a confirmation with `--bestaetigen`.
-- If folders in a backup can no longer be read, or a backup has disappeared from the storage, no data is removed there for 14 days, so that it can be brought back, for example from a trash bin. After that, data that can no longer be found through any backup is removed, so that a full storage frees up again. The backup stays marked as damaged, also if the missing files reappear. If they reappear before everything has been removed, nothing more is removed. `occ komplettsicherung:pruefen --unlesbares-freigeben` ends the wait for one backup, only for what was known to be missing before. Time during which the storage was locked or the server was off for more than nine days does not count, unless backups are always that rare.
-- A storage without a single free byte is cleaned up, too.
-- Reading all data once continues after an interruption instead of starting over.
-- Damaged data that no backup needs anymore is not reported again.
-- `occ komplettsicherung:pruefen` records damage even if the storage does not allow deleting.
-- The end date of a storage contract is the same everywhere, in German time.
-- When the storage is full, the overview only suggests keeping fewer backups if that frees up space.
-- Large storage folders are no longer reorganized every day.
-- Damage is reported even when another server has taken over the storage folder in the meantime. Backups made by another server can be told apart.
-- Browse a backup and restore files, folders or whole users.
-- Protection against tampered storage: replaced key files, swapped links, endless answers and unsigned file shares are detected.
-- Restoring a whole Nextcloud shows how old the backup is and can sign out all devices.
-- A whole Nextcloud can be restored to another type of database (MySQL/MariaDB, PostgreSQL, SQLite). Values the new database cannot store exactly are named with table and column instead of stopping the restore.
-- Restoring a database no longer depends on PHP settings such as `serialize_precision`: decimal numbers come back exactly, also on a server that is configured differently.
-- Undoing a restore can be continued with `rettung.php --fortsetzen` even if it was interrupted at the very first step.
-- If the end of a file is missing in the storage, everything before it can still be restored.
-- If it is not clear yet which backups are affected by damaged data, the list says so, also right after taking over a storage folder, and the chosen backup is checked before anything is changed. An intact backup no longer needs a confirmation.
-- Before a whole Nextcloud is restored, the storage is asked whether all data of the chosen backup is there. If something is missing or turns out to be damaged while loading, the restore stops before anything is swapped and asks first.
-- The overview names the newest complete backup that is not known to be damaged.
-- If a restore is interrupted before anything has been swapped, maintenance mode turns off by itself. `rettung.php --fortsetzen` and `--zurueck` say exactly what they did and what to do next.
-- Restoring from an older backup downloads much less than before, and restoring needs fewer requests to the storage.
-- `occ` commands and `rettung.php` explain problems in sentences instead of codes.
-- Removing the keys also removes the stored credentials of the storage.
-- Commands to back up, list, check, restore and remove.
+First release.
+
+- Daily backups of the whole Nextcloud: files, database, apps and settings. Only changes are transferred, and an interrupted backup continues where it stopped.
+- Everything is encrypted on your server before it is sent. Only your recovery key or your password opens a backup.
+- Storage of your choice: S3, SFTP, WebDAV or another Nextcloud, Windows share (SMB), FTP or FTPS, or a folder on the server. Storage from Nexthosting connects without typing in access data.
+- Browse a backup and restore single files, folders, whole users or the whole Nextcloud, also on a new server and to another type of database (MySQL/MariaDB, PostgreSQL, SQLite).
+- A restore shows first what will happen, keeps the current state as a safety copy and can be undone. The rescue script `rettung.php` works even if Nextcloud no longer starts.
+- Retention by days, weeks and months, and an option for storage that does not allow deleting.
+- Regular checks read data back from the storage and restore files as a test. Damaged backups are marked and never replace an intact one.
+- When the storage is full, expired backups and data that is no longer needed are removed first, then the backup is tried again.
+- One server per storage folder: another server can read and restore there, and makes backups only after taking over the folder.
+- `occ` commands to back up, list, check, restore, take over and remove.

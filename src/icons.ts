@@ -20,6 +20,6 @@ export const SUCHE = 'M9.5 3a6.5 6.5 0 0 1 5.2 10.4l6 6-1.4 1.4-6-6A6.5 6.5 0 1 
 export const LADEN = 'M11 4h2v8.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4 3.3 3.3zM5 18h14v2H5z'
 export const DRUCKEN = 'M7 3h10v4H7zM5 8h14a3 3 0 0 1 3 3v6h-4v4H6v-4H2v-6a3 3 0 0 1 3-3zm3 6v5h8v-5zm10-3.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z'
 export const KOPIEREN = 'M8 2h11a2 2 0 0 1 2 2v13h-2V4H8zM5 6h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8c0-1.1.9-2 2-2zm0 2v12h9V8z'
-export const SICHERUNG = 'M12 2 4 5v6c0 5.1 3.4 9.8 8 11 4.6-1.2 8-5.9 8-11V5l-8-3zm0 2.1 6 2.3V11c0 4-2.5 7.8-6 8.9C8.5 18.8 6 15 6 11V6.4z'
+export const SICHERUNG = 'M12 2a10 10 0 1 1-9.8 12h3.2A6.9 6.9 0 1 0 7.1 7.1L9.5 9.5H2V2l2.9 2.9A10 10 0 0 1 12 2zm-1.2 5h2.4v4.4l3.2 1.9-1.2 2-4.4-2.6V7z'
 export const HOLEN = 'M12 4a8 8 0 1 1-7.7 10h2.1A6 6 0 1 0 7.8 7.8L11 11H3V3l3.3 3.3A8 8 0 0 1 12 4z'
 export const EXTERN = 'M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14zM5 5h5v2H5v12h12v-5h2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7c0-1.1.9-2 2-2z'

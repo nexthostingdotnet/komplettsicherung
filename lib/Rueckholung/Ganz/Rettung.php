@@ -44,7 +44,9 @@ final class Rettung {
 			public function t(string $text, $parameters = []): string {
 				/** @var array<array-key, string> $werte */
 				$werte = is_array($parameters) ? $parameters : [$parameters];
-				return vsprintf($text, $werte);
+				$satz = vsprintf($text, $werte);
+				// Ab Nextcloud 35 verspricht IL10N::t() einen nicht leeren Text
+				return $satz === '' ? '?' : $satz;
 			}
 			#[\Override]
 			public function n(string $text_singular, string $text_plural, int $count, array $parameters = []): string {
